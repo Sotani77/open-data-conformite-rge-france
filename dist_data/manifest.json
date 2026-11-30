@@ -1,34 +1,34 @@
 {
   "cartographie-2026-couverture-artisans-rge-communes.csv": {
-    "sha256": "b7aa0b5d85611724442520d0f2e13f4ab2a5f1b526740723b432a0f4f99dfcc8",
-    "bytes": 6481093
+    "sha256": "eaf23d576bdd1c849058a13ca5ca42966e62c8051883c91f55345c02f90de3dc",
+    "bytes": 6480498
   },
   "cartographie-2026-couverture-artisans-rge-communes-comma.csv": {
-    "sha256": "ede68a7e16fa51674f2673bdb0e8e0acfc16556c07ccfe65301a5b0ac815a048",
-    "bytes": 6481093
+    "sha256": "4a94164f6a5134c05095f4c634a12932c86eb9b9c2526645e3b002aefa373e9f",
+    "bytes": 6480498
   },
   "cartographie-2026-couverture-artisans-rge-communes.parquet": {
-    "sha256": "d888c0f08f66d49c957c7f17491b479422aee887ae8185f541dbe49ce8525e66",
-    "bytes": 1460807
+    "sha256": "bca74baaff5bc1e18f54f6ac0266277647eb011bc8d016fd6597d85c39c8cb21",
+    "bytes": 1460281
   },
   "synthese-departementale-rge-2026.json": {
-    "sha256": "44e0ad5152f08859a4e03c5759e7c7da18f604fd1698fef595e94c9738f542db",
-    "bytes": 66254
+    "sha256": "cb9614b8d26761c0d1655bce0e8f887a6747535c792c3c85b8416d3adf679772",
+    "bytes": 66258
   },
   "synthese-regionale-rge-2026.json": {
-    "sha256": "0a0466e50b65a96a905732539a9cf778ac28c2eac707d9115a2bdcc6cfa02288",
-    "bytes": 15858
+    "sha256": "91ca9bcf678f6f6560299528bf911376da2d313643a79a1e4639d5cb6d520465",
+    "bytes": 15861
   },
   "schema.json": {
     "sha256": "9b17552e468dd3954a5aba0b3d772dcadc4975fc35c9dc0853b791da4d98d96c",
     "bytes": 6799
   },
   "quality-report.json": {
-    "sha256": "f2a3194289e6d663c1025455ffc7d29b3112b75ef81b5b6fb1d1bb4d591311fb",
-    "bytes": 988
+    "sha256": "09f24f736fe45122b8eb5330213633a08be45d161fd022c156bb64b8e2732c21",
+    "bytes": 985
   },
   "provenance.json": {
-    "sha256": "527d5a927c7968642ac8dce75804ca9f6cd1da70ab3f5a492d28eef2a100526c",
+    "sha256": "a5ce7827d642916145ac6c14fdac87a4d7b4468446dd272d3f55f54271cff2de",
     "bytes": 1268
   }
 }

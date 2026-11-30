@@ -36,8 +36,8 @@
       "name": "cartographie-2026-couverture-artisans-rge-communes-csv",
       "path": "dist_data/cartographie-2026-couverture-artisans-rge-communes.csv",
       "format": "csv",
-      "bytes": 6481093,
-      "hash": "sha256:b7aa0b5d85611724442520d0f2e13f4ab2a5f1b526740723b432a0f4f99dfcc8",
+      "bytes": 6480498,
+      "hash": "sha256:eaf23d576bdd1c849058a13ca5ca42966e62c8051883c91f55345c02f90de3dc",
       "profile": "tabular-data-resource",
       "encoding": "utf-8",
       "schema": {
@@ -293,8 +293,8 @@
       "name": "cartographie-2026-couverture-artisans-rge-communes-comma-csv",
       "path": "dist_data/cartographie-2026-couverture-artisans-rge-communes-comma.csv",
       "format": "csv",
-      "bytes": 6481093,
-      "hash": "sha256:ede68a7e16fa51674f2673bdb0e8e0acfc16556c07ccfe65301a5b0ac815a048",
+      "bytes": 6480498,
+      "hash": "sha256:4a94164f6a5134c05095f4c634a12932c86eb9b9c2526645e3b002aefa373e9f",
       "profile": "tabular-data-resource",
       "encoding": "utf-8",
       "schema": {
@@ -550,8 +550,8 @@
       "name": "cartographie-2026-couverture-artisans-rge-communes-parquet",
       "path": "dist_data/cartographie-2026-couverture-artisans-rge-communes.parquet",
       "format": "parquet",
-      "bytes": 1460807,
-      "hash": "sha256:d888c0f08f66d49c957c7f17491b479422aee887ae8185f541dbe49ce8525e66"
+      "bytes": 1460281,
+      "hash": "sha256:bca74baaff5bc1e18f54f6ac0266277647eb011bc8d016fd6597d85c39c8cb21"
     }
   ]
 }

@@ -1,546 +1,546 @@
 code_departement;famille;famille_travaux;nb_qualifications;nb_communes_reference;nb_communes_avec_qualification;part_communes_avec_qualification_pct;date_observation;donnees_partielles
-01;pv;Photovoltaïque;93;391;68;17.391304;2026-11-30;False
-01;pac;Pompes à chaleur;398;391;121;30.946292;2026-11-30;False
-01;isolation;Isolation;390;391;99;25.319693;2026-11-30;False
-01;chauffage;Chauffage;456;391;135;34.526854;2026-11-30;False
-01;menuiserie;Menuiserie;200;391;106;27.109974;2026-11-30;False
-02;pv;Photovoltaïque;18;797;14;1.756587;2026-11-30;False
-02;pac;Pompes à chaleur;250;797;91;11.417817;2026-11-30;False
-02;isolation;Isolation;500;797;118;14.805521;2026-11-30;False
-02;chauffage;Chauffage;329;797;107;13.425345;2026-11-30;False
-02;menuiserie;Menuiserie;212;797;104;13.048934;2026-11-30;False
-03;pv;Photovoltaïque;37;317;24;7.570978;2026-11-30;False
-03;pac;Pompes à chaleur;185;317;55;17.350158;2026-11-30;False
-03;isolation;Isolation;249;317;60;18.927445;2026-11-30;False
-03;chauffage;Chauffage;263;317;64;20.189274;2026-11-30;False
-03;menuiserie;Menuiserie;138;317;66;20.820189;2026-11-30;False
-04;pv;Photovoltaïque;39;198;24;12.121212;2026-11-30;False
-04;pac;Pompes à chaleur;110;198;26;13.131313;2026-11-30;False
-04;isolation;Isolation;125;198;28;14.141414;2026-11-30;False
-04;chauffage;Chauffage;126;198;30;15.151515;2026-11-30;False
-04;menuiserie;Menuiserie;45;198;30;15.151515;2026-11-30;False
-05;pv;Photovoltaïque;24;162;16;9.876543;2026-11-30;False
-05;pac;Pompes à chaleur;91;162;30;18.518519;2026-11-30;False
-05;isolation;Isolation;197;162;39;24.074074;2026-11-30;False
-05;chauffage;Chauffage;119;162;33;20.37037;2026-11-30;False
-05;menuiserie;Menuiserie;78;162;32;19.753086;2026-11-30;False
-06;pv;Photovoltaïque;58;163;23;14.110429;2026-11-30;False
-06;pac;Pompes à chaleur;316;163;40;24.539877;2026-11-30;False
-06;isolation;Isolation;261;163;36;22.08589;2026-11-30;False
-06;chauffage;Chauffage;276;163;42;25.766871;2026-11-30;False
-06;menuiserie;Menuiserie;161;163;35;21.472393;2026-11-30;False
-07;pv;Photovoltaïque;88;335;61;18.208955;2026-11-30;False
-07;pac;Pompes à chaleur;289;335;87;25.970149;2026-11-30;False
-07;isolation;Isolation;550;335;105;31.343284;2026-11-30;False
-07;chauffage;Chauffage;381;335;100;29.850746;2026-11-30;False
-07;menuiserie;Menuiserie;211;335;99;29.552239;2026-11-30;False
-08;pv;Photovoltaïque;7;447;7;1.565996;2026-11-30;False
-08;pac;Pompes à chaleur;112;447;43;9.619687;2026-11-30;False
-08;isolation;Isolation;326;447;76;17.002237;2026-11-30;False
-08;chauffage;Chauffage;179;447;55;12.304251;2026-11-30;False
-08;menuiserie;Menuiserie;130;447;72;16.107383;2026-11-30;False
-09;pv;Photovoltaïque;30;325;21;6.461538;2026-11-30;False
-09;pac;Pompes à chaleur;117;325;32;9.846154;2026-11-30;False
-09;isolation;Isolation;174;325;37;11.384615;2026-11-30;False
-09;chauffage;Chauffage;187;325;39;12.0;2026-11-30;False
-09;menuiserie;Menuiserie;68;325;42;12.923077;2026-11-30;False
-10;pv;Photovoltaïque;27;431;22;5.104408;2026-11-30;False
-10;pac;Pompes à chaleur;210;431;67;15.545244;2026-11-30;False
-10;isolation;Isolation;338;431;75;17.401392;2026-11-30;False
-10;chauffage;Chauffage;242;431;75;17.401392;2026-11-30;False
-10;menuiserie;Menuiserie;145;431;70;16.241299;2026-11-30;False
-11;pv;Photovoltaïque;57;433;31;7.159353;2026-11-30;False
-11;pac;Pompes à chaleur;202;433;53;12.240185;2026-11-30;False
-11;isolation;Isolation;220;433;51;11.778291;2026-11-30;False
-11;chauffage;Chauffage;183;433;57;13.163972;2026-11-30;False
-11;menuiserie;Menuiserie;91;433;51;11.778291;2026-11-30;False
-12;pv;Photovoltaïque;44;285;31;10.877193;2026-11-30;False
-12;pac;Pompes à chaleur;291;285;82;28.77193;2026-11-30;False
-12;isolation;Isolation;347;285;81;28.421053;2026-11-30;False
-12;chauffage;Chauffage;392;285;91;31.929825;2026-11-30;False
-12;menuiserie;Menuiserie;139;285;66;23.157895;2026-11-30;False
-13;pv;Photovoltaïque;139;119;46;38.655462;2026-11-30;False
-13;pac;Pompes à chaleur;508;119;75;63.02521;2026-11-30;False
-13;isolation;Isolation;431;119;63;52.941176;2026-11-30;False
-13;chauffage;Chauffage;409;119;78;65.546218;2026-11-30;False
-13;menuiserie;Menuiserie;237;119;63;52.941176;2026-11-30;False
-14;pv;Photovoltaïque;35;526;22;4.18251;2026-11-30;False
-14;pac;Pompes à chaleur;309;526;89;16.920152;2026-11-30;False
-14;isolation;Isolation;693;526;140;26.61597;2026-11-30;False
-14;chauffage;Chauffage;422;526;108;20.532319;2026-11-30;False
-14;menuiserie;Menuiserie;289;526;127;24.144487;2026-11-30;False
-15;pv;Photovoltaïque;21;250;15;6.0;2026-11-30;False
-15;pac;Pompes à chaleur;114;250;33;13.2;2026-11-30;False
-15;isolation;Isolation;200;250;46;18.4;2026-11-30;False
-15;chauffage;Chauffage;196;250;43;17.2;2026-11-30;False
-15;menuiserie;Menuiserie;111;250;51;20.4;2026-11-30;False
-16;pv;Photovoltaïque;61;359;44;12.256267;2026-11-30;False
-16;pac;Pompes à chaleur;270;359;79;22.005571;2026-11-30;False
-16;isolation;Isolation;286;359;65;18.10585;2026-11-30;False
-16;chauffage;Chauffage;314;359;84;23.398329;2026-11-30;False
-16;menuiserie;Menuiserie;107;359;56;15.598886;2026-11-30;False
-17;pv;Photovoltaïque;106;462;58;12.554113;2026-11-30;False
-17;pac;Pompes à chaleur;490;462;139;30.08658;2026-11-30;False
-17;isolation;Isolation;316;462;93;20.12987;2026-11-30;False
-17;chauffage;Chauffage;475;462;149;32.251082;2026-11-30;False
-17;menuiserie;Menuiserie;159;462;86;18.614719;2026-11-30;False
-18;pv;Photovoltaïque;14;286;14;4.895105;2026-11-30;False
-18;pac;Pompes à chaleur;153;286;48;16.783217;2026-11-30;False
-18;isolation;Isolation;180;286;43;15.034965;2026-11-30;False
-18;chauffage;Chauffage;173;286;56;19.58042;2026-11-30;False
-18;menuiserie;Menuiserie;116;286;49;17.132867;2026-11-30;False
-19;pv;Photovoltaïque;35;277;19;6.859206;2026-11-30;False
-19;pac;Pompes à chaleur;231;277;60;21.66065;2026-11-30;False
-19;isolation;Isolation;254;277;52;18.772563;2026-11-30;False
-19;chauffage;Chauffage;295;277;72;25.99278;2026-11-30;False
-19;menuiserie;Menuiserie;106;277;51;18.411552;2026-11-30;False
-21;pv;Photovoltaïque;50;698;28;4.011461;2026-11-30;False
-21;pac;Pompes à chaleur;295;698;79;11.318052;2026-11-30;False
-21;isolation;Isolation;430;698;98;14.040115;2026-11-30;False
-21;chauffage;Chauffage;429;698;99;14.183381;2026-11-30;False
-21;menuiserie;Menuiserie;204;698;108;15.472779;2026-11-30;False
-22;pv;Photovoltaïque;43;344;31;9.011628;2026-11-30;False
-22;pac;Pompes à chaleur;500;344;127;36.918605;2026-11-30;False
-22;isolation;Isolation;965;344;152;44.186047;2026-11-30;False
-22;chauffage;Chauffage;549;344;139;40.406977;2026-11-30;False
-22;menuiserie;Menuiserie;362;344;147;42.732558;2026-11-30;False
-23;pv;Photovoltaïque;13;255;8;3.137255;2026-11-30;False
-23;pac;Pompes à chaleur;88;255;30;11.764706;2026-11-30;False
-23;isolation;Isolation;147;255;42;16.470588;2026-11-30;False
-23;chauffage;Chauffage;156;255;39;15.294118;2026-11-30;False
-23;menuiserie;Menuiserie;66;255;37;14.509804;2026-11-30;False
-24;pv;Photovoltaïque;64;503;43;8.548708;2026-11-30;False
-24;pac;Pompes à chaleur;354;503;100;19.880716;2026-11-30;False
-24;isolation;Isolation;244;503;71;14.115308;2026-11-30;False
-24;chauffage;Chauffage;379;503;113;22.465209;2026-11-30;False
-24;menuiserie;Menuiserie;117;503;76;15.109344;2026-11-30;False
-25;pv;Photovoltaïque;52;563;35;6.216696;2026-11-30;False
-25;pac;Pompes à chaleur;219;563;69;12.255773;2026-11-30;False
-25;isolation;Isolation;553;563;127;22.557726;2026-11-30;False
-25;chauffage;Chauffage;376;563;93;16.51865;2026-11-30;False
-25;menuiserie;Menuiserie;238;563;122;21.669627;2026-11-30;False
-26;pv;Photovoltaïque;125;362;67;18.508287;2026-11-30;False
-26;pac;Pompes à chaleur;409;362;90;24.861878;2026-11-30;False
-26;isolation;Isolation;701;362;104;28.729282;2026-11-30;False
-26;chauffage;Chauffage;527;362;104;28.729282;2026-11-30;False
-26;menuiserie;Menuiserie;259;362;90;24.861878;2026-11-30;False
-27;pv;Photovoltaïque;21;585;18;3.076923;2026-11-30;False
-27;pac;Pompes à chaleur;283;585;95;16.239316;2026-11-30;False
-27;isolation;Isolation;491;585;111;18.974359;2026-11-30;False
-27;chauffage;Chauffage;313;585;113;19.316239;2026-11-30;False
-27;menuiserie;Menuiserie;223;585;112;19.145299;2026-11-30;False
-28;pv;Photovoltaïque;22;363;16;4.407713;2026-11-30;False
-28;pac;Pompes à chaleur;225;363;75;20.661157;2026-11-30;False
-28;isolation;Isolation;268;363;57;15.702479;2026-11-30;False
-28;chauffage;Chauffage;235;363;88;24.242424;2026-11-30;False
-28;menuiserie;Menuiserie;124;363;67;18.4573;2026-11-30;False
-29;pv;Photovoltaïque;58;277;36;12.99639;2026-11-30;False
-29;pac;Pompes à chaleur;577;277;136;49.097473;2026-11-30;False
-29;isolation;Isolation;859;277;133;48.01444;2026-11-30;False
-29;chauffage;Chauffage;696;277;146;52.707581;2026-11-30;False
-29;menuiserie;Menuiserie;383;277;127;45.848375;2026-11-30;False
-2A;pv;Photovoltaïque;26;124;11;8.870968;2026-11-30;False
-2A;pac;Pompes à chaleur;101;124;18;14.516129;2026-11-30;False
-2A;isolation;Isolation;131;124;23;18.548387;2026-11-30;False
-2A;chauffage;Chauffage;74;124;19;15.322581;2026-11-30;False
-2A;menuiserie;Menuiserie;36;124;16;12.903226;2026-11-30;False
-2B;pv;Photovoltaïque;28;236;13;5.508475;2026-11-30;False
-2B;pac;Pompes à chaleur;138;236;32;13.559322;2026-11-30;False
-2B;isolation;Isolation;152;236;25;10.59322;2026-11-30;False
-2B;chauffage;Chauffage;99;236;33;13.983051;2026-11-30;False
-2B;menuiserie;Menuiserie;32;236;15;6.355932;2026-11-30;False
-30;pv;Photovoltaïque;170;350;82;23.428571;2026-11-30;False
-30;pac;Pompes à chaleur;410;350;99;28.285714;2026-11-30;False
-30;isolation;Isolation;309;350;83;23.714286;2026-11-30;False
-30;chauffage;Chauffage;346;350;109;31.142857;2026-11-30;False
-30;menuiserie;Menuiserie;126;350;67;19.142857;2026-11-30;False
-31;pv;Photovoltaïque;222;586;103;17.576792;2026-11-30;False
-31;pac;Pompes à chaleur;786;586;162;27.645051;2026-11-30;False
-31;isolation;Isolation;704;586;147;25.085324;2026-11-30;False
-31;chauffage;Chauffage;688;586;169;28.83959;2026-11-30;False
-31;menuiserie;Menuiserie;253;586;121;20.648464;2026-11-30;False
-32;pv;Photovoltaïque;37;458;27;5.895197;2026-11-30;False
-32;pac;Pompes à chaleur;181;458;59;12.882096;2026-11-30;False
-32;isolation;Isolation;166;458;52;11.353712;2026-11-30;False
-32;chauffage;Chauffage;172;458;65;14.19214;2026-11-30;False
-32;menuiserie;Menuiserie;54;458;38;8.296943;2026-11-30;False
-33;pv;Photovoltaïque;214;534;94;17.602996;2026-11-30;False
-33;pac;Pompes à chaleur;777;534;169;31.64794;2026-11-30;False
-33;isolation;Isolation;672;534;154;28.838951;2026-11-30;False
-33;chauffage;Chauffage;725;534;188;35.205993;2026-11-30;False
-33;menuiserie;Menuiserie;286;534;133;24.906367;2026-11-30;False
-34;pv;Photovoltaïque;228;341;96;28.152493;2026-11-30;False
-34;pac;Pompes à chaleur;574;341;121;35.483871;2026-11-30;False
-34;isolation;Isolation;553;341;103;30.205279;2026-11-30;False
-34;chauffage;Chauffage;479;341;127;37.243402;2026-11-30;False
-34;menuiserie;Menuiserie;227;341;106;31.085044;2026-11-30;False
-35;pv;Photovoltaïque;55;332;47;14.156627;2026-11-30;False
-35;pac;Pompes à chaleur;586;332;140;42.168675;2026-11-30;False
-35;isolation;Isolation;916;332;167;50.301205;2026-11-30;False
-35;chauffage;Chauffage;699;332;160;48.192771;2026-11-30;False
-35;menuiserie;Menuiserie;310;332;142;42.771084;2026-11-30;False
-36;pv;Photovoltaïque;12;241;8;3.319502;2026-11-30;False
-36;pac;Pompes à chaleur;172;241;44;18.257261;2026-11-30;False
-36;isolation;Isolation;224;241;37;15.352697;2026-11-30;False
-36;chauffage;Chauffage;184;241;47;19.502075;2026-11-30;False
-36;menuiserie;Menuiserie;106;241;42;17.427386;2026-11-30;False
-37;pv;Photovoltaïque;40;272;30;11.029412;2026-11-30;False
-37;pac;Pompes à chaleur;343;272;82;30.147059;2026-11-30;False
-37;isolation;Isolation;358;272;86;31.617647;2026-11-30;False
-37;chauffage;Chauffage;324;272;87;31.985294;2026-11-30;False
-37;menuiserie;Menuiserie;179;272;90;33.088235;2026-11-30;False
-38;pv;Photovoltaïque;158;512;104;20.3125;2026-11-30;False
-38;pac;Pompes à chaleur;790;512;198;38.671875;2026-11-30;False
-38;isolation;Isolation;1187;512;211;41.210938;2026-11-30;False
-38;chauffage;Chauffage;943;512;227;44.335938;2026-11-30;False
-38;menuiserie;Menuiserie;550;512;213;41.601562;2026-11-30;False
-39;pv;Photovoltaïque;39;492;35;7.113821;2026-11-30;False
-39;pac;Pompes à chaleur;156;492;56;11.382114;2026-11-30;False
-39;isolation;Isolation;376;492;80;16.260163;2026-11-30;False
-39;chauffage;Chauffage;259;492;71;14.430894;2026-11-30;False
-39;menuiserie;Menuiserie;168;492;88;17.886179;2026-11-30;False
-40;pv;Photovoltaïque;62;327;49;14.984709;2026-11-30;False
-40;pac;Pompes à chaleur;306;327;85;25.993884;2026-11-30;False
-40;isolation;Isolation;271;327;88;26.911315;2026-11-30;False
-40;chauffage;Chauffage;254;327;88;26.911315;2026-11-30;False
-40;menuiserie;Menuiserie;105;327;69;21.100917;2026-11-30;False
-41;pv;Photovoltaïque;27;267;19;7.116105;2026-11-30;False
-41;pac;Pompes à chaleur;202;267;63;23.595506;2026-11-30;False
-41;isolation;Isolation;327;267;66;24.719101;2026-11-30;False
-41;chauffage;Chauffage;235;267;74;27.715356;2026-11-30;False
-41;menuiserie;Menuiserie;140;267;72;26.966292;2026-11-30;False
-42;pv;Photovoltaïque;98;320;59;18.4375;2026-11-30;False
-42;pac;Pompes à chaleur;490;320;120;37.5;2026-11-30;False
-42;isolation;Isolation;919;320;137;42.8125;2026-11-30;False
-42;chauffage;Chauffage;754;320;141;44.0625;2026-11-30;False
-42;menuiserie;Menuiserie;373;320;137;42.8125;2026-11-30;False
-43;pv;Photovoltaïque;44;257;29;11.284047;2026-11-30;False
-43;pac;Pompes à chaleur;226;257;62;24.124514;2026-11-30;False
-43;isolation;Isolation;363;257;74;28.793774;2026-11-30;False
-43;chauffage;Chauffage;378;257;72;28.015564;2026-11-30;False
-43;menuiserie;Menuiserie;149;257;74;28.793774;2026-11-30;False
-44;pv;Photovoltaïque;99;207;58;28.019324;2026-11-30;False
-44;pac;Pompes à chaleur;646;207;128;61.835749;2026-11-30;False
-44;isolation;Isolation;1227;207;143;69.082126;2026-11-30;False
-44;chauffage;Chauffage;784;207;141;68.115942;2026-11-30;False
-44;menuiserie;Menuiserie;470;207;137;66.183575;2026-11-30;False
-45;pv;Photovoltaïque;39;325;28;8.615385;2026-11-30;False
-45;pac;Pompes à chaleur;364;325;99;30.461538;2026-11-30;False
-45;isolation;Isolation;474;325;97;29.846154;2026-11-30;False
-45;chauffage;Chauffage;393;325;113;34.769231;2026-11-30;False
-45;menuiserie;Menuiserie;245;325;100;30.769231;2026-11-30;False
-46;pv;Photovoltaïque;21;312;18;5.769231;2026-11-30;False
-46;pac;Pompes à chaleur;144;312;52;16.666667;2026-11-30;False
-46;isolation;Isolation;203;312;55;17.628205;2026-11-30;False
-46;chauffage;Chauffage;166;312;60;19.230769;2026-11-30;False
-46;menuiserie;Menuiserie;66;312;41;13.141026;2026-11-30;False
-47;pv;Photovoltaïque;62;319;42;13.166144;2026-11-30;False
-47;pac;Pompes à chaleur;292;319;86;26.959248;2026-11-30;False
-47;isolation;Isolation;241;319;68;21.316614;2026-11-30;False
-47;chauffage;Chauffage;304;319;94;29.467085;2026-11-30;False
-47;menuiserie;Menuiserie;97;319;59;18.495298;2026-11-30;False
-48;pv;Photovoltaïque;5;152;4;2.631579;2026-11-30;False
-48;pac;Pompes à chaleur;55;152;17;11.184211;2026-11-30;False
-48;isolation;Isolation;109;152;31;20.394737;2026-11-30;False
-48;chauffage;Chauffage;106;152;22;14.473684;2026-11-30;False
-48;menuiserie;Menuiserie;37;152;20;13.157895;2026-11-30;False
-49;pv;Photovoltaïque;101;176;48;27.272727;2026-11-30;False
-49;pac;Pompes à chaleur;585;176;88;50.0;2026-11-30;False
-49;isolation;Isolation;950;176;107;60.795455;2026-11-30;False
-49;chauffage;Chauffage;735;176;92;52.272727;2026-11-30;False
-49;menuiserie;Menuiserie;389;176;92;52.272727;2026-11-30;False
-50;pv;Photovoltaïque;17;445;15;3.370787;2026-11-30;False
-50;pac;Pompes à chaleur;298;445;94;21.123596;2026-11-30;False
-50;isolation;Isolation;942;445;135;30.337079;2026-11-30;False
-50;chauffage;Chauffage;434;445;113;25.393258;2026-11-30;False
-50;menuiserie;Menuiserie;369;445;136;30.561798;2026-11-30;False
-51;pv;Photovoltaïque;34;610;23;3.770492;2026-11-30;False
-51;pac;Pompes à chaleur;230;610;68;11.147541;2026-11-30;False
-51;isolation;Isolation;497;610;86;14.098361;2026-11-30;False
-51;chauffage;Chauffage;278;610;75;12.295082;2026-11-30;False
-51;menuiserie;Menuiserie;214;610;86;14.098361;2026-11-30;False
-52;pv;Photovoltaïque;14;426;12;2.816901;2026-11-30;False
-52;pac;Pompes à chaleur;114;426;37;8.685446;2026-11-30;False
-52;isolation;Isolation;264;426;50;11.737089;2026-11-30;False
-52;chauffage;Chauffage;204;426;48;11.267606;2026-11-30;False
-52;menuiserie;Menuiserie;77;426;45;10.56338;2026-11-30;False
-53;pv;Photovoltaïque;30;240;27;11.25;2026-11-30;False
-53;pac;Pompes à chaleur;240;240;64;26.666667;2026-11-30;False
-53;isolation;Isolation;564;240;88;36.666667;2026-11-30;False
-53;chauffage;Chauffage;459;240;70;29.166667;2026-11-30;False
-53;menuiserie;Menuiserie;203;240;86;35.833333;2026-11-30;False
-54;pv;Photovoltaïque;55;591;39;6.598985;2026-11-30;False
-54;pac;Pompes à chaleur;384;591;119;20.135364;2026-11-30;False
-54;isolation;Isolation;553;591;110;18.612521;2026-11-30;False
-54;chauffage;Chauffage;488;591;137;23.181049;2026-11-30;False
-54;menuiserie;Menuiserie;197;591;107;18.104907;2026-11-30;False
-55;pv;Photovoltaïque;20;499;15;3.006012;2026-11-30;False
-55;pac;Pompes à chaleur;133;499;50;10.02004;2026-11-30;False
-55;isolation;Isolation;213;499;58;11.623246;2026-11-30;False
-55;chauffage;Chauffage;222;499;62;12.42485;2026-11-30;False
-55;menuiserie;Menuiserie;77;499;54;10.821643;2026-11-30;False
-56;pv;Photovoltaïque;41;249;32;12.851406;2026-11-30;False
-56;pac;Pompes à chaleur;531;249;130;52.208835;2026-11-30;False
-56;isolation;Isolation;779;249;140;56.2249;2026-11-30;False
-56;chauffage;Chauffage;602;249;136;54.618474;2026-11-30;False
-56;menuiserie;Menuiserie;339;249;121;48.594378;2026-11-30;False
-57;pv;Photovoltaïque;63;725;39;5.37931;2026-11-30;False
-57;pac;Pompes à chaleur;463;725;132;18.206897;2026-11-30;False
-57;isolation;Isolation;694;725;139;19.172414;2026-11-30;False
-57;chauffage;Chauffage;663;725;154;21.241379;2026-11-30;False
-57;menuiserie;Menuiserie;214;725;122;16.827586;2026-11-30;False
-58;pv;Photovoltaïque;13;309;8;2.588997;2026-11-30;False
-58;pac;Pompes à chaleur;113;309;34;11.003236;2026-11-30;False
-58;isolation;Isolation;205;309;38;12.297735;2026-11-30;False
-58;chauffage;Chauffage;154;309;38;12.297735;2026-11-30;False
-58;menuiserie;Menuiserie;100;309;48;15.533981;2026-11-30;False
-59;pv;Photovoltaïque;93;647;62;9.582689;2026-11-30;False
-59;pac;Pompes à chaleur;781;647;205;31.684699;2026-11-30;False
-59;isolation;Isolation;2276;647;277;42.812983;2026-11-30;False
-59;chauffage;Chauffage;1065;647;258;39.876352;2026-11-30;False
-59;menuiserie;Menuiserie;902;647;288;44.513138;2026-11-30;False
-60;pv;Photovoltaïque;24;680;23;3.382353;2026-11-30;False
-60;pac;Pompes à chaleur;247;680;87;12.794118;2026-11-30;False
-60;isolation;Isolation;390;680;123;18.088235;2026-11-30;False
-60;chauffage;Chauffage;282;680;118;17.352941;2026-11-30;False
-60;menuiserie;Menuiserie;216;680;123;18.088235;2026-11-30;False
-61;pv;Photovoltaïque;18;381;16;4.199475;2026-11-30;False
-61;pac;Pompes à chaleur;210;381;70;18.372703;2026-11-30;False
-61;isolation;Isolation;552;381;110;28.871391;2026-11-30;False
-61;chauffage;Chauffage;277;381;77;20.209974;2026-11-30;False
-61;menuiserie;Menuiserie;211;381;96;25.19685;2026-11-30;False
-62;pv;Photovoltaïque;80;887;62;6.989853;2026-11-30;False
-62;pac;Pompes à chaleur;572;887;177;19.954904;2026-11-30;False
-62;isolation;Isolation;1823;887;265;29.875986;2026-11-30;False
-62;chauffage;Chauffage;750;887;218;24.577227;2026-11-30;False
-62;menuiserie;Menuiserie;679;887;262;29.537768;2026-11-30;False
-63;pv;Photovoltaïque;58;463;36;7.775378;2026-11-30;False
-63;pac;Pompes à chaleur;369;463;104;22.462203;2026-11-30;False
-63;isolation;Isolation;610;463;130;28.077754;2026-11-30;False
-63;chauffage;Chauffage;507;463;132;28.509719;2026-11-30;False
-63;menuiserie;Menuiserie;265;463;110;23.758099;2026-11-30;False
-64;pv;Photovoltaïque;87;545;59;10.825688;2026-11-30;False
-64;pac;Pompes à chaleur;411;545;113;20.733945;2026-11-30;False
-64;isolation;Isolation;445;545;134;24.587156;2026-11-30;False
-64;chauffage;Chauffage;404;545;131;24.036697;2026-11-30;False
-64;menuiserie;Menuiserie;217;545;115;21.100917;2026-11-30;False
-65;pv;Photovoltaïque;28;469;21;4.477612;2026-11-30;False
-65;pac;Pompes à chaleur;135;469;38;8.102345;2026-11-30;False
-65;isolation;Isolation;190;469;57;12.153518;2026-11-30;False
-65;chauffage;Chauffage;145;469;45;9.594883;2026-11-30;False
-65;menuiserie;Menuiserie;82;469;50;10.660981;2026-11-30;False
-66;pv;Photovoltaïque;101;226;40;17.699115;2026-11-30;False
-66;pac;Pompes à chaleur;215;226;35;15.486726;2026-11-30;False
-66;isolation;Isolation;216;226;49;21.681416;2026-11-30;False
-66;chauffage;Chauffage;209;226;44;19.469027;2026-11-30;False
-66;menuiserie;Menuiserie;113;226;47;20.79646;2026-11-30;False
-67;pv;Photovoltaïque;132;514;78;15.175097;2026-11-30;False
-67;pac;Pompes à chaleur;626;514;165;32.101167;2026-11-30;False
-67;isolation;Isolation;1101;514;187;36.381323;2026-11-30;False
-67;chauffage;Chauffage;787;514;189;36.770428;2026-11-30;False
-67;menuiserie;Menuiserie;337;514;162;31.51751;2026-11-30;False
-68;pv;Photovoltaïque;77;366;47;12.84153;2026-11-30;False
-68;pac;Pompes à chaleur;386;366;97;26.502732;2026-11-30;False
-68;isolation;Isolation;710;366;107;29.234973;2026-11-30;False
-68;chauffage;Chauffage;587;366;115;31.420765;2026-11-30;False
-68;menuiserie;Menuiserie;227;366;103;28.142077;2026-11-30;False
-69;pv;Photovoltaïque;226;266;100;37.593985;2026-11-30;False
-69;pac;Pompes à chaleur;834;266;144;54.135338;2026-11-30;False
-69;isolation;Isolation;1164;266;159;59.774436;2026-11-30;False
-69;chauffage;Chauffage;904;266;159;59.774436;2026-11-30;False
-69;menuiserie;Menuiserie;533;266;153;57.518797;2026-11-30;False
-70;pv;Photovoltaïque;29;536;24;4.477612;2026-11-30;False
-70;pac;Pompes à chaleur;151;536;54;10.074627;2026-11-30;False
-70;isolation;Isolation;221;536;48;8.955224;2026-11-30;False
-70;chauffage;Chauffage;262;536;62;11.567164;2026-11-30;False
-70;menuiserie;Menuiserie;88;536;65;12.126866;2026-11-30;False
-71;pv;Photovoltaïque;65;563;38;6.749556;2026-11-30;False
-71;pac;Pompes à chaleur;426;563;135;23.978686;2026-11-30;False
-71;isolation;Isolation;580;563;131;23.268206;2026-11-30;False
-71;chauffage;Chauffage;556;563;143;25.399645;2026-11-30;False
-71;menuiserie;Menuiserie;282;563;151;26.820604;2026-11-30;False
-72;pv;Photovoltaïque;41;352;28;7.954545;2026-11-30;False
-72;pac;Pompes à chaleur;336;352;93;26.420455;2026-11-30;False
-72;isolation;Isolation;515;352;111;31.534091;2026-11-30;False
-72;chauffage;Chauffage;475;352;106;30.113636;2026-11-30;False
-72;menuiserie;Menuiserie;218;352;104;29.545455;2026-11-30;False
-73;pv;Photovoltaïque;45;273;34;12.454212;2026-11-30;False
-73;pac;Pompes à chaleur;278;273;71;26.007326;2026-11-30;False
-73;isolation;Isolation;567;273;84;30.769231;2026-11-30;False
-73;chauffage;Chauffage;346;273;87;31.868132;2026-11-30;False
-73;menuiserie;Menuiserie;264;273;94;34.432234;2026-11-30;False
-74;pv;Photovoltaïque;50;279;32;11.469534;2026-11-30;False
-74;pac;Pompes à chaleur;339;279;99;35.483871;2026-11-30;False
-74;isolation;Isolation;433;279;97;34.767025;2026-11-30;False
-74;chauffage;Chauffage;359;279;110;39.426523;2026-11-30;False
-74;menuiserie;Menuiserie;236;279;89;31.899642;2026-11-30;False
-75;pv;Photovoltaïque;65;1;1;100.0;2026-11-30;False
-75;pac;Pompes à chaleur;317;1;1;100.0;2026-11-30;False
-75;isolation;Isolation;515;1;1;100.0;2026-11-30;False
-75;chauffage;Chauffage;346;1;1;100.0;2026-11-30;False
-75;menuiserie;Menuiserie;162;1;1;100.0;2026-11-30;False
-76;pv;Photovoltaïque;37;707;24;3.394625;2026-11-30;False
-76;pac;Pompes à chaleur;412;707;118;16.69024;2026-11-30;False
-76;isolation;Isolation;824;707;180;25.459689;2026-11-30;False
-76;chauffage;Chauffage;569;707;146;20.650636;2026-11-30;False
-76;menuiserie;Menuiserie;427;707;186;26.308345;2026-11-30;False
-77;pv;Photovoltaïque;47;507;39;7.692308;2026-11-30;False
-77;pac;Pompes à chaleur;532;507;136;26.824458;2026-11-30;False
-77;isolation;Isolation;1166;507;145;28.599606;2026-11-30;False
-77;chauffage;Chauffage;639;507;158;31.163708;2026-11-30;False
-77;menuiserie;Menuiserie;468;507;151;29.783037;2026-11-30;False
-78;pv;Photovoltaïque;22;259;19;7.335907;2026-11-30;False
-78;pac;Pompes à chaleur;342;259;91;35.135135;2026-11-30;False
-78;isolation;Isolation;668;259;101;38.996139;2026-11-30;False
-78;chauffage;Chauffage;401;259;110;42.471042;2026-11-30;False
-78;menuiserie;Menuiserie;276;259;98;37.837838;2026-11-30;False
-79;pv;Photovoltaïque;68;252;43;17.063492;2026-11-30;False
-79;pac;Pompes à chaleur;276;252;73;28.968254;2026-11-30;False
-79;isolation;Isolation;366;252;75;29.761905;2026-11-30;False
-79;chauffage;Chauffage;402;252;80;31.746032;2026-11-30;False
-79;menuiserie;Menuiserie;160;252;73;28.968254;2026-11-30;False
-80;pv;Photovoltaïque;20;771;15;1.945525;2026-11-30;False
-80;pac;Pompes à chaleur;204;771;66;8.560311;2026-11-30;False
-80;isolation;Isolation;432;771;102;13.229572;2026-11-30;False
-80;chauffage;Chauffage;290;771;87;11.284047;2026-11-30;False
-80;menuiserie;Menuiserie;188;771;98;12.710765;2026-11-30;False
-81;pv;Photovoltaïque;92;314;45;14.33121;2026-11-30;False
-81;pac;Pompes à chaleur;374;314;82;26.11465;2026-11-30;False
-81;isolation;Isolation;339;314;72;22.929936;2026-11-30;False
-81;chauffage;Chauffage;391;314;86;27.388535;2026-11-30;False
-81;menuiserie;Menuiserie;145;314;73;23.248408;2026-11-30;False
-82;pv;Photovoltaïque;62;195;28;14.358974;2026-11-30;False
-82;pac;Pompes à chaleur;251;195;51;26.153846;2026-11-30;False
-82;isolation;Isolation;166;195;37;18.974359;2026-11-30;False
-82;chauffage;Chauffage;213;195;57;29.230769;2026-11-30;False
-82;menuiserie;Menuiserie;66;195;35;17.948718;2026-11-30;False
-83;pv;Photovoltaïque;101;153;51;33.333333;2026-11-30;False
-83;pac;Pompes à chaleur;319;153;60;39.215686;2026-11-30;False
-83;isolation;Isolation;240;153;43;28.104575;2026-11-30;False
-83;chauffage;Chauffage;256;153;66;43.137255;2026-11-30;False
-83;menuiserie;Menuiserie;162;153;53;34.640523;2026-11-30;False
-84;pv;Photovoltaïque;93;151;41;27.152318;2026-11-30;False
-84;pac;Pompes à chaleur;366;151;69;45.695364;2026-11-30;False
-84;isolation;Isolation;304;151;54;35.761589;2026-11-30;False
-84;chauffage;Chauffage;293;151;72;47.682119;2026-11-30;False
-84;menuiserie;Menuiserie;148;151;52;34.437086;2026-11-30;False
-85;pv;Photovoltaïque;171;253;86;33.992095;2026-11-30;False
-85;pac;Pompes à chaleur;603;253;123;48.616601;2026-11-30;False
-85;isolation;Isolation;980;253;163;64.426877;2026-11-30;False
-85;chauffage;Chauffage;783;253;133;52.56917;2026-11-30;False
-85;menuiserie;Menuiserie;457;253;156;61.660079;2026-11-30;False
-86;pv;Photovoltaïque;54;265;34;12.830189;2026-11-30;False
-86;pac;Pompes à chaleur;312;265;80;30.188679;2026-11-30;False
-86;isolation;Isolation;216;265;61;23.018868;2026-11-30;False
-86;chauffage;Chauffage;374;265;89;33.584906;2026-11-30;False
-86;menuiserie;Menuiserie;123;265;62;23.396226;2026-11-30;False
-87;pv;Photovoltaïque;55;195;28;14.358974;2026-11-30;False
-87;pac;Pompes à chaleur;259;195;56;28.717949;2026-11-30;False
-87;isolation;Isolation;311;195;51;26.153846;2026-11-30;False
-87;chauffage;Chauffage;358;195;66;33.846154;2026-11-30;False
-87;menuiserie;Menuiserie;140;195;50;25.641026;2026-11-30;False
-88;pv;Photovoltaïque;48;506;37;7.312253;2026-11-30;False
-88;pac;Pompes à chaleur;294;506;98;19.367589;2026-11-30;False
-88;isolation;Isolation;577;506;121;23.913043;2026-11-30;False
-88;chauffage;Chauffage;535;506;113;22.332016;2026-11-30;False
-88;menuiserie;Menuiserie;207;506;104;20.55336;2026-11-30;False
-89;pv;Photovoltaïque;24;423;16;3.782506;2026-11-30;False
-89;pac;Pompes à chaleur;209;423;77;18.20331;2026-11-30;False
-89;isolation;Isolation;330;423;86;20.330969;2026-11-30;False
-89;chauffage;Chauffage;337;423;89;21.040189;2026-11-30;False
-89;menuiserie;Menuiserie;177;423;101;23.877069;2026-11-30;False
-90;pv;Photovoltaïque;10;101;7;6.930693;2026-11-30;False
-90;pac;Pompes à chaleur;68;101;22;21.782178;2026-11-30;False
-90;isolation;Isolation;150;101;29;28.712871;2026-11-30;False
-90;chauffage;Chauffage;80;101;26;25.742574;2026-11-30;False
-90;menuiserie;Menuiserie;28;101;20;19.80198;2026-11-30;False
-91;pv;Photovoltaïque;34;194;22;11.340206;2026-11-30;False
-91;pac;Pompes à chaleur;414;194;94;48.453608;2026-11-30;False
-91;isolation;Isolation;1121;194;97;50.0;2026-11-30;False
-91;chauffage;Chauffage;470;194;104;53.608247;2026-11-30;False
-91;menuiserie;Menuiserie;466;194;98;50.515464;2026-11-30;False
-92;pv;Photovoltaïque;44;36;16;44.444444;2026-11-30;False
-92;pac;Pompes à chaleur;247;36;31;86.111111;2026-11-30;False
-92;isolation;Isolation;563;36;33;91.666667;2026-11-30;False
-92;chauffage;Chauffage;268;36;33;91.666667;2026-11-30;False
-92;menuiserie;Menuiserie;193;36;30;83.333333;2026-11-30;False
-93;pv;Photovoltaïque;50;39;20;51.282051;2026-11-30;False
-93;pac;Pompes à chaleur;342;39;33;84.615385;2026-11-30;False
-93;isolation;Isolation;711;39;38;97.435897;2026-11-30;False
-93;chauffage;Chauffage;376;39;35;89.74359;2026-11-30;False
-93;menuiserie;Menuiserie;205;39;36;92.307692;2026-11-30;False
-94;pv;Photovoltaïque;47;47;18;38.297872;2026-11-30;False
-94;pac;Pompes à chaleur;374;47;41;87.234043;2026-11-30;False
-94;isolation;Isolation;1031;47;43;91.489362;2026-11-30;False
-94;chauffage;Chauffage;466;47;43;91.489362;2026-11-30;False
-94;menuiserie;Menuiserie;321;47;39;82.978723;2026-11-30;False
-95;pv;Photovoltaïque;36;183;19;10.382514;2026-11-30;False
-95;pac;Pompes à chaleur;313;183;69;37.704918;2026-11-30;False
-95;isolation;Isolation;604;183;71;38.797814;2026-11-30;False
-95;chauffage;Chauffage;351;183;78;42.622951;2026-11-30;False
-95;menuiserie;Menuiserie;225;183;67;36.612022;2026-11-30;False
-971;pv;Photovoltaïque;21;32;11;34.375;2026-11-30;False
-971;pac;Pompes à chaleur;7;32;2;6.25;2026-11-30;False
-971;isolation;Isolation;25;32;6;18.75;2026-11-30;False
-971;chauffage;Chauffage;16;32;8;25.0;2026-11-30;False
-971;menuiserie;Menuiserie;2;32;1;3.125;2026-11-30;False
-972;pv;Photovoltaïque;17;34;9;26.470588;2026-11-30;False
-972;pac;Pompes à chaleur;7;34;3;8.823529;2026-11-30;False
-972;isolation;Isolation;33;34;6;17.647059;2026-11-30;False
-972;chauffage;Chauffage;10;34;4;11.764706;2026-11-30;False
-972;menuiserie;Menuiserie;0;34;0;0.0;2026-11-30;False
-973;pv;Photovoltaïque;7;22;4;18.181818;2026-11-30;False
-973;pac;Pompes à chaleur;1;22;1;4.545455;2026-11-30;False
-973;isolation;Isolation;4;22;1;4.545455;2026-11-30;False
-973;chauffage;Chauffage;10;22;5;22.727273;2026-11-30;False
-973;menuiserie;Menuiserie;0;22;0;0.0;2026-11-30;False
-974;pv;Photovoltaïque;52;24;13;54.166667;2026-11-30;False
-974;pac;Pompes à chaleur;24;24;8;33.333333;2026-11-30;False
-974;isolation;Isolation;88;24;15;62.5;2026-11-30;False
-974;chauffage;Chauffage;36;24;11;45.833333;2026-11-30;False
-974;menuiserie;Menuiserie;5;24;4;16.666667;2026-11-30;False
-975;pv;Photovoltaïque;0;2;0;0.0;2026-11-30;False
-975;pac;Pompes à chaleur;0;2;0;0.0;2026-11-30;False
-975;isolation;Isolation;0;2;0;0.0;2026-11-30;False
-975;chauffage;Chauffage;0;2;0;0.0;2026-11-30;False
-975;menuiserie;Menuiserie;0;2;0;0.0;2026-11-30;False
-976;pv;Photovoltaïque;1;17;1;5.882353;2026-11-30;False
-976;pac;Pompes à chaleur;1;17;1;5.882353;2026-11-30;False
-976;isolation;Isolation;0;17;0;0.0;2026-11-30;False
-976;chauffage;Chauffage;2;17;2;11.764706;2026-11-30;False
-976;menuiserie;Menuiserie;0;17;0;0.0;2026-11-30;False
-977;pv;Photovoltaïque;0;1;0;0.0;2026-11-30;False
-977;pac;Pompes à chaleur;0;1;0;0.0;2026-11-30;False
-977;isolation;Isolation;0;1;0;0.0;2026-11-30;False
-977;chauffage;Chauffage;0;1;0;0.0;2026-11-30;False
-977;menuiserie;Menuiserie;0;1;0;0.0;2026-11-30;False
-978;pv;Photovoltaïque;0;1;0;0.0;2026-11-30;False
-978;pac;Pompes à chaleur;0;1;0;0.0;2026-11-30;False
-978;isolation;Isolation;0;1;0;0.0;2026-11-30;False
-978;chauffage;Chauffage;0;1;0;0.0;2026-11-30;False
-978;menuiserie;Menuiserie;0;1;0;0.0;2026-11-30;False
-984;pv;Photovoltaïque;0;5;0;0.0;2026-11-30;False
-984;pac;Pompes à chaleur;0;5;0;0.0;2026-11-30;False
-984;isolation;Isolation;0;5;0;0.0;2026-11-30;False
-984;chauffage;Chauffage;0;5;0;0.0;2026-11-30;False
-984;menuiserie;Menuiserie;0;5;0;0.0;2026-11-30;False
-986;pv;Photovoltaïque;0;3;0;0.0;2026-11-30;False
-986;pac;Pompes à chaleur;0;3;0;0.0;2026-11-30;False
-986;isolation;Isolation;0;3;0;0.0;2026-11-30;False
-986;chauffage;Chauffage;0;3;0;0.0;2026-11-30;False
-986;menuiserie;Menuiserie;0;3;0;0.0;2026-11-30;False
-987;pv;Photovoltaïque;0;48;0;0.0;2026-11-30;False
-987;pac;Pompes à chaleur;0;48;0;0.0;2026-11-30;False
-987;isolation;Isolation;0;48;0;0.0;2026-11-30;False
-987;chauffage;Chauffage;0;48;0;0.0;2026-11-30;False
-987;menuiserie;Menuiserie;0;48;0;0.0;2026-11-30;False
-988;pv;Photovoltaïque;0;33;0;0.0;2026-11-30;False
-988;pac;Pompes à chaleur;0;33;0;0.0;2026-11-30;False
-988;isolation;Isolation;0;33;0;0.0;2026-11-30;False
-988;chauffage;Chauffage;0;33;0;0.0;2026-11-30;False
-988;menuiserie;Menuiserie;0;33;0;0.0;2026-11-30;False
-989;pv;Photovoltaïque;0;1;0;0.0;2026-11-30;False
-989;pac;Pompes à chaleur;0;1;0;0.0;2026-11-30;False
-989;isolation;Isolation;0;1;0;0.0;2026-11-30;False
-989;chauffage;Chauffage;0;1;0;0.0;2026-11-30;False
-989;menuiserie;Menuiserie;0;1;0;0.0;2026-11-30;False
+01;pv;Photovoltaïque;96;391;70;17.902813;2026-12-07;False
+01;pac;Pompes à chaleur;409;391;124;31.713555;2026-12-07;False
+01;isolation;Isolation;392;391;101;25.831202;2026-12-07;False
+01;chauffage;Chauffage;463;391;137;35.038363;2026-12-07;False
+01;menuiserie;Menuiserie;199;391;106;27.109974;2026-12-07;False
+02;pv;Photovoltaïque;18;797;14;1.756587;2026-12-07;False
+02;pac;Pompes à chaleur;249;797;89;11.166876;2026-12-07;False
+02;isolation;Isolation;495;797;116;14.55458;2026-12-07;False
+02;chauffage;Chauffage;331;797;106;13.299875;2026-12-07;False
+02;menuiserie;Menuiserie;212;797;105;13.174404;2026-12-07;False
+03;pv;Photovoltaïque;38;317;25;7.886435;2026-12-07;False
+03;pac;Pompes à chaleur;192;317;54;17.0347;2026-12-07;False
+03;isolation;Isolation;254;317;62;19.55836;2026-12-07;False
+03;chauffage;Chauffage;265;317;63;19.873817;2026-12-07;False
+03;menuiserie;Menuiserie;140;317;68;21.451104;2026-12-07;False
+04;pv;Photovoltaïque;41;198;24;12.121212;2026-12-07;False
+04;pac;Pompes à chaleur;114;198;27;13.636364;2026-12-07;False
+04;isolation;Isolation;125;198;28;14.141414;2026-12-07;False
+04;chauffage;Chauffage;128;198;31;15.656566;2026-12-07;False
+04;menuiserie;Menuiserie;46;198;30;15.151515;2026-12-07;False
+05;pv;Photovoltaïque;23;162;15;9.259259;2026-12-07;False
+05;pac;Pompes à chaleur;93;162;30;18.518519;2026-12-07;False
+05;isolation;Isolation;195;162;37;22.839506;2026-12-07;False
+05;chauffage;Chauffage;122;162;33;20.37037;2026-12-07;False
+05;menuiserie;Menuiserie;77;162;32;19.753086;2026-12-07;False
+06;pv;Photovoltaïque;56;163;23;14.110429;2026-12-07;False
+06;pac;Pompes à chaleur;308;163;40;24.539877;2026-12-07;False
+06;isolation;Isolation;260;163;36;22.08589;2026-12-07;False
+06;chauffage;Chauffage;271;163;42;25.766871;2026-12-07;False
+06;menuiserie;Menuiserie;159;163;35;21.472393;2026-12-07;False
+07;pv;Photovoltaïque;86;335;62;18.507463;2026-12-07;False
+07;pac;Pompes à chaleur;291;335;91;27.164179;2026-12-07;False
+07;isolation;Isolation;511;335;101;30.149254;2026-12-07;False
+07;chauffage;Chauffage;378;335;102;30.447761;2026-12-07;False
+07;menuiserie;Menuiserie;205;335;98;29.253731;2026-12-07;False
+08;pv;Photovoltaïque;7;447;7;1.565996;2026-12-07;False
+08;pac;Pompes à chaleur;112;447;43;9.619687;2026-12-07;False
+08;isolation;Isolation;324;447;76;17.002237;2026-12-07;False
+08;chauffage;Chauffage;177;447;55;12.304251;2026-12-07;False
+08;menuiserie;Menuiserie;129;447;73;16.331096;2026-12-07;False
+09;pv;Photovoltaïque;31;325;21;6.461538;2026-12-07;False
+09;pac;Pompes à chaleur;117;325;32;9.846154;2026-12-07;False
+09;isolation;Isolation;171;325;36;11.076923;2026-12-07;False
+09;chauffage;Chauffage;186;325;39;12.0;2026-12-07;False
+09;menuiserie;Menuiserie;67;325;42;12.923077;2026-12-07;False
+10;pv;Photovoltaïque;26;431;22;5.104408;2026-12-07;False
+10;pac;Pompes à chaleur;214;431;68;15.777262;2026-12-07;False
+10;isolation;Isolation;353;431;76;17.633411;2026-12-07;False
+10;chauffage;Chauffage;239;431;76;17.633411;2026-12-07;False
+10;menuiserie;Menuiserie;150;431;71;16.473318;2026-12-07;False
+11;pv;Photovoltaïque;56;433;31;7.159353;2026-12-07;False
+11;pac;Pompes à chaleur;203;433;53;12.240185;2026-12-07;False
+11;isolation;Isolation;215;433;51;11.778291;2026-12-07;False
+11;chauffage;Chauffage;185;433;57;13.163972;2026-12-07;False
+11;menuiserie;Menuiserie;90;433;51;11.778291;2026-12-07;False
+12;pv;Photovoltaïque;45;285;32;11.22807;2026-12-07;False
+12;pac;Pompes à chaleur;297;285;82;28.77193;2026-12-07;False
+12;isolation;Isolation;344;285;81;28.421053;2026-12-07;False
+12;chauffage;Chauffage;394;285;90;31.578947;2026-12-07;False
+12;menuiserie;Menuiserie;139;285;66;23.157895;2026-12-07;False
+13;pv;Photovoltaïque;141;119;46;38.655462;2026-12-07;False
+13;pac;Pompes à chaleur;510;119;74;62.184874;2026-12-07;False
+13;isolation;Isolation;438;119;64;53.781513;2026-12-07;False
+13;chauffage;Chauffage;409;119;77;64.705882;2026-12-07;False
+13;menuiserie;Menuiserie;239;119;63;52.941176;2026-12-07;False
+14;pv;Photovoltaïque;35;526;22;4.18251;2026-12-07;False
+14;pac;Pompes à chaleur;309;526;89;16.920152;2026-12-07;False
+14;isolation;Isolation;686;526;140;26.61597;2026-12-07;False
+14;chauffage;Chauffage;421;526;109;20.722433;2026-12-07;False
+14;menuiserie;Menuiserie;287;526;125;23.764259;2026-12-07;False
+15;pv;Photovoltaïque;23;250;15;6.0;2026-12-07;False
+15;pac;Pompes à chaleur;114;250;33;13.2;2026-12-07;False
+15;isolation;Isolation;200;250;46;18.4;2026-12-07;False
+15;chauffage;Chauffage;198;250;43;17.2;2026-12-07;False
+15;menuiserie;Menuiserie;111;250;51;20.4;2026-12-07;False
+16;pv;Photovoltaïque;61;359;44;12.256267;2026-12-07;False
+16;pac;Pompes à chaleur;268;359;78;21.727019;2026-12-07;False
+16;isolation;Isolation;286;359;65;18.10585;2026-12-07;False
+16;chauffage;Chauffage;321;359;83;23.119777;2026-12-07;False
+16;menuiserie;Menuiserie;106;359;55;15.320334;2026-12-07;False
+17;pv;Photovoltaïque;106;462;58;12.554113;2026-12-07;False
+17;pac;Pompes à chaleur;490;462;139;30.08658;2026-12-07;False
+17;isolation;Isolation;318;462;93;20.12987;2026-12-07;False
+17;chauffage;Chauffage;476;462;150;32.467532;2026-12-07;False
+17;menuiserie;Menuiserie;157;462;86;18.614719;2026-12-07;False
+18;pv;Photovoltaïque;15;286;14;4.895105;2026-12-07;False
+18;pac;Pompes à chaleur;155;286;48;16.783217;2026-12-07;False
+18;isolation;Isolation;179;286;43;15.034965;2026-12-07;False
+18;chauffage;Chauffage;173;286;55;19.230769;2026-12-07;False
+18;menuiserie;Menuiserie;116;286;48;16.783217;2026-12-07;False
+19;pv;Photovoltaïque;35;277;19;6.859206;2026-12-07;False
+19;pac;Pompes à chaleur;235;277;60;21.66065;2026-12-07;False
+19;isolation;Isolation;256;277;52;18.772563;2026-12-07;False
+19;chauffage;Chauffage;297;277;72;25.99278;2026-12-07;False
+19;menuiserie;Menuiserie;104;277;51;18.411552;2026-12-07;False
+21;pv;Photovoltaïque;50;698;28;4.011461;2026-12-07;False
+21;pac;Pompes à chaleur;295;698;78;11.174785;2026-12-07;False
+21;isolation;Isolation;427;698;97;13.896848;2026-12-07;False
+21;chauffage;Chauffage;426;698;99;14.183381;2026-12-07;False
+21;menuiserie;Menuiserie;205;698;108;15.472779;2026-12-07;False
+22;pv;Photovoltaïque;46;344;31;9.011628;2026-12-07;False
+22;pac;Pompes à chaleur;503;344;129;37.5;2026-12-07;False
+22;isolation;Isolation;965;344;152;44.186047;2026-12-07;False
+22;chauffage;Chauffage;554;344;140;40.697674;2026-12-07;False
+22;menuiserie;Menuiserie;362;344;148;43.023256;2026-12-07;False
+23;pv;Photovoltaïque;12;255;8;3.137255;2026-12-07;False
+23;pac;Pompes à chaleur;88;255;30;11.764706;2026-12-07;False
+23;isolation;Isolation;144;255;42;16.470588;2026-12-07;False
+23;chauffage;Chauffage;158;255;38;14.901961;2026-12-07;False
+23;menuiserie;Menuiserie;65;255;37;14.509804;2026-12-07;False
+24;pv;Photovoltaïque;63;503;43;8.548708;2026-12-07;False
+24;pac;Pompes à chaleur;346;503;97;19.284294;2026-12-07;False
+24;isolation;Isolation;242;503;70;13.916501;2026-12-07;False
+24;chauffage;Chauffage;370;503;109;21.66998;2026-12-07;False
+24;menuiserie;Menuiserie;112;503;75;14.910537;2026-12-07;False
+25;pv;Photovoltaïque;50;563;34;6.039076;2026-12-07;False
+25;pac;Pompes à chaleur;215;563;67;11.900533;2026-12-07;False
+25;isolation;Isolation;555;563;127;22.557726;2026-12-07;False
+25;chauffage;Chauffage;378;563;92;16.34103;2026-12-07;False
+25;menuiserie;Menuiserie;238;563;121;21.492007;2026-12-07;False
+26;pv;Photovoltaïque;124;362;67;18.508287;2026-12-07;False
+26;pac;Pompes à chaleur;404;362;90;24.861878;2026-12-07;False
+26;isolation;Isolation;667;362;104;28.729282;2026-12-07;False
+26;chauffage;Chauffage;523;362;104;28.729282;2026-12-07;False
+26;menuiserie;Menuiserie;249;362;88;24.309392;2026-12-07;False
+27;pv;Photovoltaïque;20;585;17;2.905983;2026-12-07;False
+27;pac;Pompes à chaleur;287;585;98;16.752137;2026-12-07;False
+27;isolation;Isolation;482;585;111;18.974359;2026-12-07;False
+27;chauffage;Chauffage;314;585;116;19.82906;2026-12-07;False
+27;menuiserie;Menuiserie;219;585;111;18.974359;2026-12-07;False
+28;pv;Photovoltaïque;22;363;16;4.407713;2026-12-07;False
+28;pac;Pompes à chaleur;227;363;75;20.661157;2026-12-07;False
+28;isolation;Isolation;268;363;57;15.702479;2026-12-07;False
+28;chauffage;Chauffage;237;363;88;24.242424;2026-12-07;False
+28;menuiserie;Menuiserie;125;363;68;18.732782;2026-12-07;False
+29;pv;Photovoltaïque;61;277;36;12.99639;2026-12-07;False
+29;pac;Pompes à chaleur;579;277;136;49.097473;2026-12-07;False
+29;isolation;Isolation;840;277;133;48.01444;2026-12-07;False
+29;chauffage;Chauffage;691;277;145;52.34657;2026-12-07;False
+29;menuiserie;Menuiserie;381;277;127;45.848375;2026-12-07;False
+2A;pv;Photovoltaïque;26;124;11;8.870968;2026-12-07;False
+2A;pac;Pompes à chaleur;102;124;18;14.516129;2026-12-07;False
+2A;isolation;Isolation;131;124;23;18.548387;2026-12-07;False
+2A;chauffage;Chauffage;75;124;19;15.322581;2026-12-07;False
+2A;menuiserie;Menuiserie;36;124;16;12.903226;2026-12-07;False
+2B;pv;Photovoltaïque;29;236;13;5.508475;2026-12-07;False
+2B;pac;Pompes à chaleur;144;236;32;13.559322;2026-12-07;False
+2B;isolation;Isolation;153;236;24;10.169492;2026-12-07;False
+2B;chauffage;Chauffage;100;236;33;13.983051;2026-12-07;False
+2B;menuiserie;Menuiserie;31;236;15;6.355932;2026-12-07;False
+30;pv;Photovoltaïque;170;350;82;23.428571;2026-12-07;False
+30;pac;Pompes à chaleur;412;350;99;28.285714;2026-12-07;False
+30;isolation;Isolation;304;350;81;23.142857;2026-12-07;False
+30;chauffage;Chauffage;344;350;108;30.857143;2026-12-07;False
+30;menuiserie;Menuiserie;126;350;66;18.857143;2026-12-07;False
+31;pv;Photovoltaïque;221;586;104;17.74744;2026-12-07;False
+31;pac;Pompes à chaleur;786;586;162;27.645051;2026-12-07;False
+31;isolation;Isolation;697;586;146;24.914676;2026-12-07;False
+31;chauffage;Chauffage;688;586;169;28.83959;2026-12-07;False
+31;menuiserie;Menuiserie;251;586;119;20.307167;2026-12-07;False
+32;pv;Photovoltaïque;36;458;26;5.676856;2026-12-07;False
+32;pac;Pompes à chaleur;183;458;59;12.882096;2026-12-07;False
+32;isolation;Isolation;165;458;51;11.135371;2026-12-07;False
+32;chauffage;Chauffage;173;458;65;14.19214;2026-12-07;False
+32;menuiserie;Menuiserie;53;458;36;7.860262;2026-12-07;False
+33;pv;Photovoltaïque;213;534;92;17.228464;2026-12-07;False
+33;pac;Pompes à chaleur;761;534;165;30.898876;2026-12-07;False
+33;isolation;Isolation;654;534;150;28.089888;2026-12-07;False
+33;chauffage;Chauffage;707;534;186;34.831461;2026-12-07;False
+33;menuiserie;Menuiserie;285;534;133;24.906367;2026-12-07;False
+34;pv;Photovoltaïque;229;341;96;28.152493;2026-12-07;False
+34;pac;Pompes à chaleur;581;341;120;35.190616;2026-12-07;False
+34;isolation;Isolation;554;341;103;30.205279;2026-12-07;False
+34;chauffage;Chauffage;479;341;126;36.950147;2026-12-07;False
+34;menuiserie;Menuiserie;228;341;106;31.085044;2026-12-07;False
+35;pv;Photovoltaïque;53;332;45;13.554217;2026-12-07;False
+35;pac;Pompes à chaleur;556;332;135;40.662651;2026-12-07;False
+35;isolation;Isolation;875;332;164;49.39759;2026-12-07;False
+35;chauffage;Chauffage;656;332;157;47.289157;2026-12-07;False
+35;menuiserie;Menuiserie;300;332;139;41.86747;2026-12-07;False
+36;pv;Photovoltaïque;13;241;9;3.73444;2026-12-07;False
+36;pac;Pompes à chaleur;172;241;44;18.257261;2026-12-07;False
+36;isolation;Isolation;220;241;36;14.937759;2026-12-07;False
+36;chauffage;Chauffage;181;241;47;19.502075;2026-12-07;False
+36;menuiserie;Menuiserie;102;241;40;16.59751;2026-12-07;False
+37;pv;Photovoltaïque;41;272;31;11.397059;2026-12-07;False
+37;pac;Pompes à chaleur;347;272;82;30.147059;2026-12-07;False
+37;isolation;Isolation;363;272;85;31.25;2026-12-07;False
+37;chauffage;Chauffage;327;272;87;31.985294;2026-12-07;False
+37;menuiserie;Menuiserie;180;272;90;33.088235;2026-12-07;False
+38;pv;Photovoltaïque;160;512;104;20.3125;2026-12-07;False
+38;pac;Pompes à chaleur;788;512;198;38.671875;2026-12-07;False
+38;isolation;Isolation;1121;512;203;39.648438;2026-12-07;False
+38;chauffage;Chauffage;940;512;225;43.945312;2026-12-07;False
+38;menuiserie;Menuiserie;533;512;209;40.820312;2026-12-07;False
+39;pv;Photovoltaïque;40;492;36;7.317073;2026-12-07;False
+39;pac;Pompes à chaleur;158;492;57;11.585366;2026-12-07;False
+39;isolation;Isolation;376;492;80;16.260163;2026-12-07;False
+39;chauffage;Chauffage;248;492;69;14.02439;2026-12-07;False
+39;menuiserie;Menuiserie;167;492;87;17.682927;2026-12-07;False
+40;pv;Photovoltaïque;62;327;48;14.678899;2026-12-07;False
+40;pac;Pompes à chaleur;298;327;81;24.770642;2026-12-07;False
+40;isolation;Isolation;259;327;87;26.605505;2026-12-07;False
+40;chauffage;Chauffage;252;327;86;26.299694;2026-12-07;False
+40;menuiserie;Menuiserie;106;327;71;21.712538;2026-12-07;False
+41;pv;Photovoltaïque;30;267;21;7.865169;2026-12-07;False
+41;pac;Pompes à chaleur;198;267;62;23.220974;2026-12-07;False
+41;isolation;Isolation;332;267;67;25.093633;2026-12-07;False
+41;chauffage;Chauffage;229;267;73;27.340824;2026-12-07;False
+41;menuiserie;Menuiserie;141;267;73;27.340824;2026-12-07;False
+42;pv;Photovoltaïque;97;320;58;18.125;2026-12-07;False
+42;pac;Pompes à chaleur;489;320;120;37.5;2026-12-07;False
+42;isolation;Isolation;923;320;136;42.5;2026-12-07;False
+42;chauffage;Chauffage;749;320;141;44.0625;2026-12-07;False
+42;menuiserie;Menuiserie;376;320;137;42.8125;2026-12-07;False
+43;pv;Photovoltaïque;43;257;29;11.284047;2026-12-07;False
+43;pac;Pompes à chaleur;230;257;62;24.124514;2026-12-07;False
+43;isolation;Isolation;363;257;74;28.793774;2026-12-07;False
+43;chauffage;Chauffage;379;257;72;28.015564;2026-12-07;False
+43;menuiserie;Menuiserie;149;257;74;28.793774;2026-12-07;False
+44;pv;Photovoltaïque;97;207;57;27.536232;2026-12-07;False
+44;pac;Pompes à chaleur;636;207;127;61.352657;2026-12-07;False
+44;isolation;Isolation;1229;207;143;69.082126;2026-12-07;False
+44;chauffage;Chauffage;769;207;141;68.115942;2026-12-07;False
+44;menuiserie;Menuiserie;470;207;137;66.183575;2026-12-07;False
+45;pv;Photovoltaïque;41;325;29;8.923077;2026-12-07;False
+45;pac;Pompes à chaleur;360;325;99;30.461538;2026-12-07;False
+45;isolation;Isolation;468;325;96;29.538462;2026-12-07;False
+45;chauffage;Chauffage;401;325;113;34.769231;2026-12-07;False
+45;menuiserie;Menuiserie;243;325;99;30.461538;2026-12-07;False
+46;pv;Photovoltaïque;22;312;19;6.089744;2026-12-07;False
+46;pac;Pompes à chaleur;142;312;51;16.346154;2026-12-07;False
+46;isolation;Isolation;197;312;53;16.987179;2026-12-07;False
+46;chauffage;Chauffage;163;312;57;18.269231;2026-12-07;False
+46;menuiserie;Menuiserie;64;312;39;12.5;2026-12-07;False
+47;pv;Photovoltaïque;62;319;42;13.166144;2026-12-07;False
+47;pac;Pompes à chaleur;292;319;85;26.645768;2026-12-07;False
+47;isolation;Isolation;233;319;67;21.003135;2026-12-07;False
+47;chauffage;Chauffage;305;319;94;29.467085;2026-12-07;False
+47;menuiserie;Menuiserie;96;319;59;18.495298;2026-12-07;False
+48;pv;Photovoltaïque;5;152;4;2.631579;2026-12-07;False
+48;pac;Pompes à chaleur;55;152;17;11.184211;2026-12-07;False
+48;isolation;Isolation;109;152;31;20.394737;2026-12-07;False
+48;chauffage;Chauffage;106;152;22;14.473684;2026-12-07;False
+48;menuiserie;Menuiserie;38;152;20;13.157895;2026-12-07;False
+49;pv;Photovoltaïque;98;176;48;27.272727;2026-12-07;False
+49;pac;Pompes à chaleur;575;176;88;50.0;2026-12-07;False
+49;isolation;Isolation;954;176;106;60.227273;2026-12-07;False
+49;chauffage;Chauffage;727;176;92;52.272727;2026-12-07;False
+49;menuiserie;Menuiserie;392;176;92;52.272727;2026-12-07;False
+50;pv;Photovoltaïque;17;445;15;3.370787;2026-12-07;False
+50;pac;Pompes à chaleur;304;445;95;21.348315;2026-12-07;False
+50;isolation;Isolation;939;445;135;30.337079;2026-12-07;False
+50;chauffage;Chauffage;435;445;113;25.393258;2026-12-07;False
+50;menuiserie;Menuiserie;366;445;136;30.561798;2026-12-07;False
+51;pv;Photovoltaïque;33;610;23;3.770492;2026-12-07;False
+51;pac;Pompes à chaleur;224;610;68;11.147541;2026-12-07;False
+51;isolation;Isolation;492;610;85;13.934426;2026-12-07;False
+51;chauffage;Chauffage;273;610;75;12.295082;2026-12-07;False
+51;menuiserie;Menuiserie;212;610;86;14.098361;2026-12-07;False
+52;pv;Photovoltaïque;14;426;12;2.816901;2026-12-07;False
+52;pac;Pompes à chaleur;112;426;36;8.450704;2026-12-07;False
+52;isolation;Isolation;255;426;49;11.502347;2026-12-07;False
+52;chauffage;Chauffage;199;426;47;11.032864;2026-12-07;False
+52;menuiserie;Menuiserie;77;426;45;10.56338;2026-12-07;False
+53;pv;Photovoltaïque;30;240;27;11.25;2026-12-07;False
+53;pac;Pompes à chaleur;240;240;64;26.666667;2026-12-07;False
+53;isolation;Isolation;555;240;87;36.25;2026-12-07;False
+53;chauffage;Chauffage;453;240;69;28.75;2026-12-07;False
+53;menuiserie;Menuiserie;201;240;86;35.833333;2026-12-07;False
+54;pv;Photovoltaïque;54;591;38;6.42978;2026-12-07;False
+54;pac;Pompes à chaleur;382;591;119;20.135364;2026-12-07;False
+54;isolation;Isolation;550;591;110;18.612521;2026-12-07;False
+54;chauffage;Chauffage;481;591;136;23.011844;2026-12-07;False
+54;menuiserie;Menuiserie;193;591;105;17.766497;2026-12-07;False
+55;pv;Photovoltaïque;20;499;15;3.006012;2026-12-07;False
+55;pac;Pompes à chaleur;132;499;49;9.819639;2026-12-07;False
+55;isolation;Isolation;203;499;54;10.821643;2026-12-07;False
+55;chauffage;Chauffage;218;499;61;12.224449;2026-12-07;False
+55;menuiserie;Menuiserie;74;499;52;10.420842;2026-12-07;False
+56;pv;Photovoltaïque;43;249;32;12.851406;2026-12-07;False
+56;pac;Pompes à chaleur;540;249;132;53.012048;2026-12-07;False
+56;isolation;Isolation;781;249;139;55.823293;2026-12-07;False
+56;chauffage;Chauffage;597;249;137;55.02008;2026-12-07;False
+56;menuiserie;Menuiserie;338;249;120;48.192771;2026-12-07;False
+57;pv;Photovoltaïque;63;725;39;5.37931;2026-12-07;False
+57;pac;Pompes à chaleur;471;725;134;18.482759;2026-12-07;False
+57;isolation;Isolation;678;725;136;18.758621;2026-12-07;False
+57;chauffage;Chauffage;652;725;155;21.37931;2026-12-07;False
+57;menuiserie;Menuiserie;208;725;119;16.413793;2026-12-07;False
+58;pv;Photovoltaïque;13;309;8;2.588997;2026-12-07;False
+58;pac;Pompes à chaleur;113;309;34;11.003236;2026-12-07;False
+58;isolation;Isolation;195;309;37;11.97411;2026-12-07;False
+58;chauffage;Chauffage;153;309;38;12.297735;2026-12-07;False
+58;menuiserie;Menuiserie;96;309;46;14.886731;2026-12-07;False
+59;pv;Photovoltaïque;92;647;61;9.42813;2026-12-07;False
+59;pac;Pompes à chaleur;781;647;205;31.684699;2026-12-07;False
+59;isolation;Isolation;2251;647;275;42.503864;2026-12-07;False
+59;chauffage;Chauffage;1062;647;259;40.030912;2026-12-07;False
+59;menuiserie;Menuiserie;896;647;287;44.358578;2026-12-07;False
+60;pv;Photovoltaïque;24;680;23;3.382353;2026-12-07;False
+60;pac;Pompes à chaleur;245;680;86;12.647059;2026-12-07;False
+60;isolation;Isolation;386;680;122;17.941176;2026-12-07;False
+60;chauffage;Chauffage;276;680;116;17.058824;2026-12-07;False
+60;menuiserie;Menuiserie;217;680;124;18.235294;2026-12-07;False
+61;pv;Photovoltaïque;18;381;16;4.199475;2026-12-07;False
+61;pac;Pompes à chaleur;218;381;72;18.897638;2026-12-07;False
+61;isolation;Isolation;552;381;109;28.608924;2026-12-07;False
+61;chauffage;Chauffage;287;381;79;20.734908;2026-12-07;False
+61;menuiserie;Menuiserie;211;381;96;25.19685;2026-12-07;False
+62;pv;Photovoltaïque;81;887;62;6.989853;2026-12-07;False
+62;pac;Pompes à chaleur;563;887;176;19.842165;2026-12-07;False
+62;isolation;Isolation;1779;887;262;29.537768;2026-12-07;False
+62;chauffage;Chauffage;738;887;217;24.464487;2026-12-07;False
+62;menuiserie;Menuiserie;670;887;259;29.199549;2026-12-07;False
+63;pv;Photovoltaïque;56;463;34;7.343413;2026-12-07;False
+63;pac;Pompes à chaleur;371;463;105;22.678186;2026-12-07;False
+63;isolation;Isolation;616;463;131;28.293737;2026-12-07;False
+63;chauffage;Chauffage;508;463;132;28.509719;2026-12-07;False
+63;menuiserie;Menuiserie;265;463;110;23.758099;2026-12-07;False
+64;pv;Photovoltaïque;88;545;60;11.009174;2026-12-07;False
+64;pac;Pompes à chaleur;402;545;111;20.366972;2026-12-07;False
+64;isolation;Isolation;439;545;135;24.770642;2026-12-07;False
+64;chauffage;Chauffage;393;545;129;23.669725;2026-12-07;False
+64;menuiserie;Menuiserie;214;545;115;21.100917;2026-12-07;False
+65;pv;Photovoltaïque;28;469;21;4.477612;2026-12-07;False
+65;pac;Pompes à chaleur;135;469;38;8.102345;2026-12-07;False
+65;isolation;Isolation;180;469;53;11.30064;2026-12-07;False
+65;chauffage;Chauffage;144;469;44;9.381663;2026-12-07;False
+65;menuiserie;Menuiserie;80;469;49;10.447761;2026-12-07;False
+66;pv;Photovoltaïque;102;226;40;17.699115;2026-12-07;False
+66;pac;Pompes à chaleur;217;226;35;15.486726;2026-12-07;False
+66;isolation;Isolation;216;226;48;21.238938;2026-12-07;False
+66;chauffage;Chauffage;210;226;44;19.469027;2026-12-07;False
+66;menuiserie;Menuiserie;114;226;47;20.79646;2026-12-07;False
+67;pv;Photovoltaïque;132;514;78;15.175097;2026-12-07;False
+67;pac;Pompes à chaleur;626;514;163;31.712062;2026-12-07;False
+67;isolation;Isolation;1098;514;186;36.18677;2026-12-07;False
+67;chauffage;Chauffage;783;514;187;36.381323;2026-12-07;False
+67;menuiserie;Menuiserie;331;514;158;30.7393;2026-12-07;False
+68;pv;Photovoltaïque;74;366;44;12.021858;2026-12-07;False
+68;pac;Pompes à chaleur;390;366;99;27.04918;2026-12-07;False
+68;isolation;Isolation;699;366;108;29.508197;2026-12-07;False
+68;chauffage;Chauffage;575;366;115;31.420765;2026-12-07;False
+68;menuiserie;Menuiserie;226;366;105;28.688525;2026-12-07;False
+69;pv;Photovoltaïque;223;266;99;37.218045;2026-12-07;False
+69;pac;Pompes à chaleur;853;266;145;54.511278;2026-12-07;False
+69;isolation;Isolation;1142;266;158;59.398496;2026-12-07;False
+69;chauffage;Chauffage;903;266;159;59.774436;2026-12-07;False
+69;menuiserie;Menuiserie;518;266;151;56.766917;2026-12-07;False
+70;pv;Photovoltaïque;29;536;24;4.477612;2026-12-07;False
+70;pac;Pompes à chaleur;155;536;54;10.074627;2026-12-07;False
+70;isolation;Isolation;223;536;49;9.141791;2026-12-07;False
+70;chauffage;Chauffage;263;536;64;11.940299;2026-12-07;False
+70;menuiserie;Menuiserie;85;536;64;11.940299;2026-12-07;False
+71;pv;Photovoltaïque;61;563;36;6.394316;2026-12-07;False
+71;pac;Pompes à chaleur;424;563;135;23.978686;2026-12-07;False
+71;isolation;Isolation;532;563;122;21.669627;2026-12-07;False
+71;chauffage;Chauffage;539;563;143;25.399645;2026-12-07;False
+71;menuiserie;Menuiserie;269;563;148;26.287744;2026-12-07;False
+72;pv;Photovoltaïque;41;352;28;7.954545;2026-12-07;False
+72;pac;Pompes à chaleur;338;352;96;27.272727;2026-12-07;False
+72;isolation;Isolation;512;352;110;31.25;2026-12-07;False
+72;chauffage;Chauffage;472;352;108;30.681818;2026-12-07;False
+72;menuiserie;Menuiserie;218;352;104;29.545455;2026-12-07;False
+73;pv;Photovoltaïque;43;273;34;12.454212;2026-12-07;False
+73;pac;Pompes à chaleur;281;273;74;27.106227;2026-12-07;False
+73;isolation;Isolation;567;273;84;30.769231;2026-12-07;False
+73;chauffage;Chauffage;354;273;90;32.967033;2026-12-07;False
+73;menuiserie;Menuiserie;264;273;94;34.432234;2026-12-07;False
+74;pv;Photovoltaïque;51;279;33;11.827957;2026-12-07;False
+74;pac;Pompes à chaleur;341;279;101;36.200717;2026-12-07;False
+74;isolation;Isolation;440;279;98;35.125448;2026-12-07;False
+74;chauffage;Chauffage;356;279;111;39.784946;2026-12-07;False
+74;menuiserie;Menuiserie;242;279;89;31.899642;2026-12-07;False
+75;pv;Photovoltaïque;66;1;1;100.0;2026-12-07;False
+75;pac;Pompes à chaleur;313;1;1;100.0;2026-12-07;False
+75;isolation;Isolation;519;1;1;100.0;2026-12-07;False
+75;chauffage;Chauffage;343;1;1;100.0;2026-12-07;False
+75;menuiserie;Menuiserie;162;1;1;100.0;2026-12-07;False
+76;pv;Photovoltaïque;37;707;24;3.394625;2026-12-07;False
+76;pac;Pompes à chaleur;410;707;117;16.548798;2026-12-07;False
+76;isolation;Isolation;819;707;179;25.318246;2026-12-07;False
+76;chauffage;Chauffage;566;707;146;20.650636;2026-12-07;False
+76;menuiserie;Menuiserie;423;707;185;26.166902;2026-12-07;False
+77;pv;Photovoltaïque;47;507;40;7.889546;2026-12-07;False
+77;pac;Pompes à chaleur;534;507;138;27.218935;2026-12-07;False
+77;isolation;Isolation;1158;507;144;28.402367;2026-12-07;False
+77;chauffage;Chauffage;638;507;159;31.360947;2026-12-07;False
+77;menuiserie;Menuiserie;471;507;151;29.783037;2026-12-07;False
+78;pv;Photovoltaïque;22;259;19;7.335907;2026-12-07;False
+78;pac;Pompes à chaleur;348;259;92;35.521236;2026-12-07;False
+78;isolation;Isolation;647;259;103;39.76834;2026-12-07;False
+78;chauffage;Chauffage;400;259;111;42.857143;2026-12-07;False
+78;menuiserie;Menuiserie;273;259;99;38.223938;2026-12-07;False
+79;pv;Photovoltaïque;67;252;43;17.063492;2026-12-07;False
+79;pac;Pompes à chaleur;278;252;73;28.968254;2026-12-07;False
+79;isolation;Isolation;361;252;75;29.761905;2026-12-07;False
+79;chauffage;Chauffage;402;252;80;31.746032;2026-12-07;False
+79;menuiserie;Menuiserie;158;252;73;28.968254;2026-12-07;False
+80;pv;Photovoltaïque;20;771;15;1.945525;2026-12-07;False
+80;pac;Pompes à chaleur;204;771;66;8.560311;2026-12-07;False
+80;isolation;Isolation;438;771;104;13.488975;2026-12-07;False
+80;chauffage;Chauffage;287;771;86;11.154345;2026-12-07;False
+80;menuiserie;Menuiserie;187;771;98;12.710765;2026-12-07;False
+81;pv;Photovoltaïque;90;314;45;14.33121;2026-12-07;False
+81;pac;Pompes à chaleur;378;314;83;26.433121;2026-12-07;False
+81;isolation;Isolation;339;314;72;22.929936;2026-12-07;False
+81;chauffage;Chauffage;393;314;87;27.707006;2026-12-07;False
+81;menuiserie;Menuiserie;145;314;75;23.88535;2026-12-07;False
+82;pv;Photovoltaïque;61;195;27;13.846154;2026-12-07;False
+82;pac;Pompes à chaleur;257;195;51;26.153846;2026-12-07;False
+82;isolation;Isolation;166;195;37;18.974359;2026-12-07;False
+82;chauffage;Chauffage;214;195;57;29.230769;2026-12-07;False
+82;menuiserie;Menuiserie;66;195;36;18.461538;2026-12-07;False
+83;pv;Photovoltaïque;102;153;51;33.333333;2026-12-07;False
+83;pac;Pompes à chaleur;325;153;61;39.869281;2026-12-07;False
+83;isolation;Isolation;232;153;42;27.45098;2026-12-07;False
+83;chauffage;Chauffage;257;153;67;43.79085;2026-12-07;False
+83;menuiserie;Menuiserie;160;153;53;34.640523;2026-12-07;False
+84;pv;Photovoltaïque;94;151;41;27.152318;2026-12-07;False
+84;pac;Pompes à chaleur;368;151;68;45.033113;2026-12-07;False
+84;isolation;Isolation;297;151;54;35.761589;2026-12-07;False
+84;chauffage;Chauffage;293;151;71;47.019868;2026-12-07;False
+84;menuiserie;Menuiserie;146;151;52;34.437086;2026-12-07;False
+85;pv;Photovoltaïque;171;253;87;34.387352;2026-12-07;False
+85;pac;Pompes à chaleur;603;253;124;49.011858;2026-12-07;False
+85;isolation;Isolation;976;253;162;64.031621;2026-12-07;False
+85;chauffage;Chauffage;771;253;134;52.964427;2026-12-07;False
+85;menuiserie;Menuiserie;447;253;155;61.264822;2026-12-07;False
+86;pv;Photovoltaïque;53;265;33;12.45283;2026-12-07;False
+86;pac;Pompes à chaleur;316;265;82;30.943396;2026-12-07;False
+86;isolation;Isolation;216;265;61;23.018868;2026-12-07;False
+86;chauffage;Chauffage;376;265;89;33.584906;2026-12-07;False
+86;menuiserie;Menuiserie;123;265;62;23.396226;2026-12-07;False
+87;pv;Photovoltaïque;55;195;28;14.358974;2026-12-07;False
+87;pac;Pompes à chaleur;259;195;57;29.230769;2026-12-07;False
+87;isolation;Isolation;313;195;50;25.641026;2026-12-07;False
+87;chauffage;Chauffage;358;195;66;33.846154;2026-12-07;False
+87;menuiserie;Menuiserie;142;195;49;25.128205;2026-12-07;False
+88;pv;Photovoltaïque;48;506;37;7.312253;2026-12-07;False
+88;pac;Pompes à chaleur;298;506;99;19.565217;2026-12-07;False
+88;isolation;Isolation;587;506;123;24.3083;2026-12-07;False
+88;chauffage;Chauffage;539;506;113;22.332016;2026-12-07;False
+88;menuiserie;Menuiserie;205;506;104;20.55336;2026-12-07;False
+89;pv;Photovoltaïque;24;423;16;3.782506;2026-12-07;False
+89;pac;Pompes à chaleur;209;423;77;18.20331;2026-12-07;False
+89;isolation;Isolation;319;423;84;19.858156;2026-12-07;False
+89;chauffage;Chauffage;337;423;89;21.040189;2026-12-07;False
+89;menuiserie;Menuiserie;171;423;99;23.404255;2026-12-07;False
+90;pv;Photovoltaïque;10;101;6;5.940594;2026-12-07;False
+90;pac;Pompes à chaleur;68;101;21;20.792079;2026-12-07;False
+90;isolation;Isolation;146;101;29;28.712871;2026-12-07;False
+90;chauffage;Chauffage;78;101;26;25.742574;2026-12-07;False
+90;menuiserie;Menuiserie;28;101;20;19.80198;2026-12-07;False
+91;pv;Photovoltaïque;35;194;23;11.85567;2026-12-07;False
+91;pac;Pompes à chaleur;414;194;94;48.453608;2026-12-07;False
+91;isolation;Isolation;1144;194;98;50.515464;2026-12-07;False
+91;chauffage;Chauffage;470;194;106;54.639175;2026-12-07;False
+91;menuiserie;Menuiserie;476;194;98;50.515464;2026-12-07;False
+92;pv;Photovoltaïque;44;36;16;44.444444;2026-12-07;False
+92;pac;Pompes à chaleur;246;36;31;86.111111;2026-12-07;False
+92;isolation;Isolation;565;36;33;91.666667;2026-12-07;False
+92;chauffage;Chauffage;264;36;33;91.666667;2026-12-07;False
+92;menuiserie;Menuiserie;194;36;30;83.333333;2026-12-07;False
+93;pv;Photovoltaïque;53;39;21;53.846154;2026-12-07;False
+93;pac;Pompes à chaleur;346;39;33;84.615385;2026-12-07;False
+93;isolation;Isolation;710;39;38;97.435897;2026-12-07;False
+93;chauffage;Chauffage;382;39;35;89.74359;2026-12-07;False
+93;menuiserie;Menuiserie;205;39;36;92.307692;2026-12-07;False
+94;pv;Photovoltaïque;47;47;17;36.170213;2026-12-07;False
+94;pac;Pompes à chaleur;371;47;41;87.234043;2026-12-07;False
+94;isolation;Isolation;1022;47;43;91.489362;2026-12-07;False
+94;chauffage;Chauffage;468;47;43;91.489362;2026-12-07;False
+94;menuiserie;Menuiserie;313;47;38;80.851064;2026-12-07;False
+95;pv;Photovoltaïque;36;183;19;10.382514;2026-12-07;False
+95;pac;Pompes à chaleur;315;183;69;37.704918;2026-12-07;False
+95;isolation;Isolation;605;183;71;38.797814;2026-12-07;False
+95;chauffage;Chauffage;352;183;78;42.622951;2026-12-07;False
+95;menuiserie;Menuiserie;225;183;67;36.612022;2026-12-07;False
+971;pv;Photovoltaïque;20;32;10;31.25;2026-12-07;False
+971;pac;Pompes à chaleur;8;32;2;6.25;2026-12-07;False
+971;isolation;Isolation;25;32;6;18.75;2026-12-07;False
+971;chauffage;Chauffage;15;32;7;21.875;2026-12-07;False
+971;menuiserie;Menuiserie;2;32;1;3.125;2026-12-07;False
+972;pv;Photovoltaïque;18;34;9;26.470588;2026-12-07;False
+972;pac;Pompes à chaleur;7;34;3;8.823529;2026-12-07;False
+972;isolation;Isolation;33;34;6;17.647059;2026-12-07;False
+972;chauffage;Chauffage;10;34;4;11.764706;2026-12-07;False
+972;menuiserie;Menuiserie;0;34;0;0.0;2026-12-07;False
+973;pv;Photovoltaïque;9;22;5;22.727273;2026-12-07;False
+973;pac;Pompes à chaleur;1;22;1;4.545455;2026-12-07;False
+973;isolation;Isolation;4;22;1;4.545455;2026-12-07;False
+973;chauffage;Chauffage;10;22;5;22.727273;2026-12-07;False
+973;menuiserie;Menuiserie;0;22;0;0.0;2026-12-07;False
+974;pv;Photovoltaïque;50;24;13;54.166667;2026-12-07;False
+974;pac;Pompes à chaleur;22;24;8;33.333333;2026-12-07;False
+974;isolation;Isolation;90;24;15;62.5;2026-12-07;False
+974;chauffage;Chauffage;35;24;11;45.833333;2026-12-07;False
+974;menuiserie;Menuiserie;5;24;4;16.666667;2026-12-07;False
+975;pv;Photovoltaïque;0;2;0;0.0;2026-12-07;False
+975;pac;Pompes à chaleur;0;2;0;0.0;2026-12-07;False
+975;isolation;Isolation;0;2;0;0.0;2026-12-07;False
+975;chauffage;Chauffage;0;2;0;0.0;2026-12-07;False
+975;menuiserie;Menuiserie;0;2;0;0.0;2026-12-07;False
+976;pv;Photovoltaïque;1;17;1;5.882353;2026-12-07;False
+976;pac;Pompes à chaleur;1;17;1;5.882353;2026-12-07;False
+976;isolation;Isolation;0;17;0;0.0;2026-12-07;False
+976;chauffage;Chauffage;2;17;2;11.764706;2026-12-07;False
+976;menuiserie;Menuiserie;0;17;0;0.0;2026-12-07;False
+977;pv;Photovoltaïque;0;1;0;0.0;2026-12-07;False
+977;pac;Pompes à chaleur;0;1;0;0.0;2026-12-07;False
+977;isolation;Isolation;0;1;0;0.0;2026-12-07;False
+977;chauffage;Chauffage;0;1;0;0.0;2026-12-07;False
+977;menuiserie;Menuiserie;0;1;0;0.0;2026-12-07;False
+978;pv;Photovoltaïque;0;1;0;0.0;2026-12-07;False
+978;pac;Pompes à chaleur;2;1;1;100.0;2026-12-07;False
+978;isolation;Isolation;0;1;0;0.0;2026-12-07;False
+978;chauffage;Chauffage;1;1;1;100.0;2026-12-07;False
+978;menuiserie;Menuiserie;0;1;0;0.0;2026-12-07;False
+984;pv;Photovoltaïque;0;5;0;0.0;2026-12-07;False
+984;pac;Pompes à chaleur;0;5;0;0.0;2026-12-07;False
+984;isolation;Isolation;0;5;0;0.0;2026-12-07;False
+984;chauffage;Chauffage;0;5;0;0.0;2026-12-07;False
+984;menuiserie;Menuiserie;0;5;0;0.0;2026-12-07;False
+986;pv;Photovoltaïque;0;3;0;0.0;2026-12-07;False
+986;pac;Pompes à chaleur;0;3;0;0.0;2026-12-07;False
+986;isolation;Isolation;0;3;0;0.0;2026-12-07;False
+986;chauffage;Chauffage;0;3;0;0.0;2026-12-07;False
+986;menuiserie;Menuiserie;0;3;0;0.0;2026-12-07;False
+987;pv;Photovoltaïque;0;48;0;0.0;2026-12-07;False
+987;pac;Pompes à chaleur;0;48;0;0.0;2026-12-07;False
+987;isolation;Isolation;0;48;0;0.0;2026-12-07;False
+987;chauffage;Chauffage;0;48;0;0.0;2026-12-07;False
+987;menuiserie;Menuiserie;0;48;0;0.0;2026-12-07;False
+988;pv;Photovoltaïque;0;33;0;0.0;2026-12-07;False
+988;pac;Pompes à chaleur;0;33;0;0.0;2026-12-07;False
+988;isolation;Isolation;0;33;0;0.0;2026-12-07;False
+988;chauffage;Chauffage;0;33;0;0.0;2026-12-07;False
+988;menuiserie;Menuiserie;0;33;0;0.0;2026-12-07;False
+989;pv;Photovoltaïque;0;1;0;0.0;2026-12-07;False
+989;pac;Pompes à chaleur;0;1;0;0.0;2026-12-07;False
+989;isolation;Isolation;0;1;0;0.0;2026-12-07;False
+989;chauffage;Chauffage;0;1;0;0.0;2026-12-07;False
+989;menuiserie;Menuiserie;0;1;0;0.0;2026-12-07;False

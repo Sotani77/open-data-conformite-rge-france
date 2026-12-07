@@ -1,5 +1,5 @@
 {
-  "status": "published",
+  "status": "data-gouv-published",
   "dry_run": false,
   "dataset_id": "6adc25ea40eac239ba1c33ba",
   "dataset_url": "https://www.data.gouv.fr/datasets/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements",
@@ -10,7 +10,7 @@
       "title": "schema.json",
       "format": "json",
       "type": "documentation",
-      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/20261130-192718/schema.json",
+      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/1d93da96-0114-4453-bda4-0b4fd1fd3519/20261207-195115/schema.json",
       "latest": "https://www.data.gouv.fr/api/1/datasets/r/1d93da96-0114-4453-bda4-0b4fd1fd3519",
       "preview_url": null
     },
@@ -19,7 +19,7 @@
       "title": "cartographie-2026-couverture-artisans-rge-communes.csv",
       "format": "csv",
       "type": "main",
-      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/20261130-192728/cartographie-2026-couverture-artisans-rge-communes.csv",
+      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/6d595024-2c9c-43d2-b30f-3b2a393ae501/20261207-195126/cartographie-2026-couverture-artisans-rge-communes.csv",
       "latest": "https://www.data.gouv.fr/api/1/datasets/r/6d595024-2c9c-43d2-b30f-3b2a393ae501",
       "preview_url": "https://explore.data.gouv.fr/fr/resources/6d595024-2c9c-43d2-b30f-3b2a393ae501"
     },
@@ -28,7 +28,7 @@
       "title": "cartographie-2026-couverture-artisans-rge-communes-comma.csv",
       "format": "csv",
       "type": "main",
-      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/20261130-192738/cartographie-2026-couverture-artisans-rge-communes-comma.csv",
+      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/6d7532c0-ae4d-4b49-8c9c-19403621235f/20261207-195137/cartographie-2026-couverture-artisans-rge-communes-comma.csv",
       "latest": "https://www.data.gouv.fr/api/1/datasets/r/6d7532c0-ae4d-4b49-8c9c-19403621235f",
       "preview_url": "https://explore.data.gouv.fr/fr/resources/6d7532c0-ae4d-4b49-8c9c-19403621235f"
     },
@@ -37,7 +37,7 @@
       "title": "cartographie-2026-couverture-artisans-rge-communes.parquet",
       "format": "parquet",
       "type": "main",
-      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/20261130-192747/cartographie-2026-couverture-artisans-rge-communes.parquet",
+      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/7e5de73b-44f9-49b4-9a27-6682c27e7612/20261207-195139/cartographie-2026-couverture-artisans-rge-communes.parquet",
       "latest": "https://www.data.gouv.fr/api/1/datasets/r/7e5de73b-44f9-49b4-9a27-6682c27e7612",
       "preview_url": null
     },
@@ -46,7 +46,7 @@
       "title": "synthese-departementale-rge-2026.json",
       "format": "json",
       "type": "main",
-      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/20261130-192801/synthese-departementale-rge-2026.json",
+      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/83509300-fdc0-43c9-a278-5fe1e3623711/20261207-195141/synthese-departementale-rge-2026.json",
       "latest": "https://www.data.gouv.fr/api/1/datasets/r/83509300-fdc0-43c9-a278-5fe1e3623711",
       "preview_url": null
     },
@@ -55,7 +55,7 @@
       "title": "synthese-regionale-rge-2026.json",
       "format": "json",
       "type": "main",
-      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/20261130-192810/synthese-regionale-rge-2026.json",
+      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/c37499aa-fb41-403e-bd43-b8fb0f15edf3/20261207-195141/synthese-regionale-rge-2026.json",
       "latest": "https://www.data.gouv.fr/api/1/datasets/r/c37499aa-fb41-403e-bd43-b8fb0f15edf3",
       "preview_url": null
     },
@@ -64,7 +64,7 @@
       "title": "quality-report.json",
       "format": "json",
       "type": "documentation",
-      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/20261130-192820/quality-report.json",
+      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/dbe29aa9-6a3e-400e-ab11-a2ae95f9139f/20261207-195142/quality-report.json",
       "latest": "https://www.data.gouv.fr/api/1/datasets/r/dbe29aa9-6a3e-400e-ab11-a2ae95f9139f",
       "preview_url": null
     },
@@ -73,7 +73,7 @@
       "title": "provenance.json",
       "format": "json",
       "type": "documentation",
-      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/20261130-192829/provenance.json",
+      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/f1fdffcb-d9db-4501-9d6e-7b0754b4b4bc/20261207-195152/provenance.json",
       "latest": "https://www.data.gouv.fr/api/1/datasets/r/f1fdffcb-d9db-4501-9d6e-7b0754b4b4bc",
       "preview_url": null
     },
@@ -82,7 +82,7 @@
       "title": "manifest.json",
       "format": "json",
       "type": "documentation",
-      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/20261130-192829/manifest.json",
+      "url": "https://static.data.gouv.fr/resources/cartographie-2026-de-la-couverture-dartisans-rge-par-commune-vs-nombre-de-logements/accf07c9-e64c-4517-b09d-b2008e409ba6/20261207-195200/manifest.json",
       "latest": "https://www.data.gouv.fr/api/1/datasets/r/accf07c9-e64c-4517-b09d-b2008e409ba6",
       "preview_url": null
     },
@@ -106,49 +106,49 @@
         {
           "id": "e55cb210-f970-40af-b36d-742dd876b06a",
           "title": "schema.json",
-          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/20261130-192840/schema.json",
+          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/e55cb210-f970-40af-b36d-742dd876b06a/20261207-195212/schema.json",
           "format": "json",
           "type": "documentation"
         },
         {
           "id": "42ca3d65-dd1c-4825-8095-f4e302e79374",
           "title": "communes-sans-etablissement-rge-2026.csv",
-          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/20261130-192848/communes-sans-etablissement-rge-2026.csv",
+          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/42ca3d65-dd1c-4825-8095-f4e302e79374/20261207-195219/communes-sans-etablissement-rge-2026.csv",
           "format": "csv",
           "type": "main"
         },
         {
           "id": "c05bfd81-de06-476a-a055-b61cd5353ceb",
           "title": "communes-sans-etablissement-rge-2026.parquet",
-          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/20261130-192856/communes-sans-etablissement-rge-2026.parquet",
+          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/c05bfd81-de06-476a-a055-b61cd5353ceb/20261207-195229/communes-sans-etablissement-rge-2026.parquet",
           "format": "parquet",
           "type": "main"
         },
         {
           "id": "60cb1b17-ab59-44d7-a3f4-ad9ece169077",
           "title": "synthese.json",
-          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/20261130-192906/synthese.json",
+          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/60cb1b17-ab59-44d7-a3f4-ad9ece169077/20261207-195230/synthese.json",
           "format": "json",
           "type": "main"
         },
         {
           "id": "d649b007-3ff6-4a70-987b-63204849822c",
           "title": "provenance.json",
-          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/20261130-192914/provenance.json",
+          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/d649b007-3ff6-4a70-987b-63204849822c/20261207-195232/provenance.json",
           "format": "json",
           "type": "documentation"
         },
         {
           "id": "aa1723cf-6ba3-4454-86bd-9cd4dcce7187",
           "title": "quality-report.json",
-          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/20261130-192915/quality-report.json",
+          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/aa1723cf-6ba3-4454-86bd-9cd4dcce7187/20261207-195239/quality-report.json",
           "format": "json",
           "type": "documentation"
         },
         {
           "id": "6dcb9e32-076d-4432-a106-82b747c39f96",
           "title": "manifest.json",
-          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/20261130-192924/manifest.json",
+          "url": "https://static.data.gouv.fr/resources/communes-sans-etablissement-de-travaux-rge-actif-recense-2026/6dcb9e32-076d-4432-a106-82b747c39f96/20261207-195239/manifest.json",
           "format": "json",
           "type": "documentation"
         },
@@ -170,49 +170,49 @@
         {
           "id": "f94fafd0-91d0-4164-8fc9-6e48551d4248",
           "title": "schema.json",
-          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/20261130-192935/schema.json",
+          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/f94fafd0-91d0-4164-8fc9-6e48551d4248/20261207-195251/schema.json",
           "format": "json",
           "type": "documentation"
         },
         {
           "id": "a1aa58ff-4ab9-4c6a-b414-e0b481fcddec",
           "title": "qualifications-rge-metiers-departements-2026.csv",
-          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/20261130-192945/qualifications-rge-metiers-departements-2026.csv",
+          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/a1aa58ff-4ab9-4c6a-b414-e0b481fcddec/20261207-195259/qualifications-rge-metiers-departements-2026.csv",
           "format": "csv",
           "type": "main"
         },
         {
           "id": "25665143-243e-4f98-a4c5-eebdff18707b",
           "title": "qualifications-rge-metiers-departements-2026.parquet",
-          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/20261130-192955/qualifications-rge-metiers-departements-2026.parquet",
+          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/25665143-243e-4f98-a4c5-eebdff18707b/20261207-195308/qualifications-rge-metiers-departements-2026.parquet",
           "format": "parquet",
           "type": "main"
         },
         {
           "id": "627ec3d5-0a4a-45bb-9b68-5521c0e0af14",
           "title": "synthese.json",
-          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/20261130-193003/synthese.json",
+          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/627ec3d5-0a4a-45bb-9b68-5521c0e0af14/20261207-195309/synthese.json",
           "format": "json",
           "type": "main"
         },
         {
           "id": "66be1b7d-d15e-4c05-a1e0-bf12b9f55362",
           "title": "provenance.json",
-          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/20261130-193004/provenance.json",
+          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/66be1b7d-d15e-4c05-a1e0-bf12b9f55362/20261207-195310/provenance.json",
           "format": "json",
           "type": "documentation"
         },
         {
           "id": "b56455d2-cbf6-449a-b1a3-3d44ecfba218",
           "title": "quality-report.json",
-          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/20261130-193012/quality-report.json",
+          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/b56455d2-cbf6-449a-b1a3-3d44ecfba218/20261207-195311/quality-report.json",
           "format": "json",
           "type": "documentation"
         },
         {
           "id": "de7d6cd8-85e9-4a46-9b1c-46f774c30dd7",
           "title": "manifest.json",
-          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/20261130-193021/manifest.json",
+          "url": "https://static.data.gouv.fr/resources/qualifications-rge-actives-par-famille-de-travaux-et-departement-2026/de7d6cd8-85e9-4a46-9b1c-46f774c30dd7/20261207-195319/manifest.json",
           "format": "json",
           "type": "documentation"
         },
@@ -225,8 +225,5 @@
         }
       ]
     }
-  },
-  "github_data_commit": "5f829561331134a56ab4472ad34f8935af2ab2e7",
-  "pages_url": "https://sotani77.github.io/open-data-conformite-rge-france/",
-  "pages_status": "built"
+  }
 }

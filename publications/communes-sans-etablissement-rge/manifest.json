@@ -1,26 +1,26 @@
 {
   "communes-sans-etablissement-rge-2026.csv": {
-    "sha256": "ab0fa8f6b8b2e440c981fed44876e47b6e1d62c48ede7945b384f5bcfeaf73ad",
-    "bytes": 1740352
+    "sha256": "bb4439dbe8ef665108421c37ae3f53d8ebfcc7cba4500c3897c837ff0668f61d",
+    "bytes": 1744003
   },
   "communes-sans-etablissement-rge-2026.parquet": {
-    "sha256": "9d063051a0d1176ec337fc62ddb4f8c6c7f43b414686ffd7588da992586d9883",
-    "bytes": 553296
+    "sha256": "fd1dccd10ceb185530183dcf6bbe20f379fd4fcf533f0e6a15d3c4620c683904",
+    "bytes": 560573
   },
   "schema.json": {
     "sha256": "cd45d23a181a4242c952e8d78bb03e9155610bb415542e3a6b453be7a6e1ae2c",
     "bytes": 3754
   },
   "synthese.json": {
-    "sha256": "020018a7ade7a1d17f7e55fb1d602e6a97ffaba94ba98ece559155d23f445aa6",
-    "bytes": 43525
+    "sha256": "b62a1c2beb09b1d2f06a477d2f96ee4e70d95773c4850abeff42b1a849854c8d",
+    "bytes": 43532
   },
   "provenance.json": {
-    "sha256": "1ea7704c1012b58f89487727cd2759b63baaa63bb345ce29d8654317ead4e751",
+    "sha256": "d2933876145426e0ad3b5537abc0cdea20db3196ab7dcd698df6a4dea4267178",
     "bytes": 1551
   },
   "quality-report.json": {
-    "sha256": "1ede2d8e20367337cf296373d6ffdb70b86651ff4bb5ffe8c477b8f7f73089ea",
-    "bytes": 1144
+    "sha256": "430fdca94d68134137316ec7fde6c30339ab176f7de0f3f2b55d555eda5bb24e",
+    "bytes": 1101
   }
 }

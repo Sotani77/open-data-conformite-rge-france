@@ -3,24 +3,24 @@
 <desc id="desc">Ratios calculés sur les communes au dénominateur connu. Le graphique ne mesure pas les disponibilités des entreprises.</desc>
 <rect width="960" height="984" fill="#f7f8f5"/>
 <g font-family="Arial, sans-serif" fill="#17332e"><text x="24" y="34" font-size="20" font-weight="bold">Entreprises RGE / 1 000 logements</text>
-<text x="24" y="88" font-size="14">Guadeloupe</text><rect x="300" y="72" width="49.38" height="22" rx="3" fill="#267665"/><text x="359.38" y="88" font-size="14">0,18</text>
-<text x="24" y="122" font-size="14">Martinique</text><rect x="300" y="106" width="43.45" height="22" rx="3" fill="#267665"/><text x="353.45" y="122" font-size="14">0,16</text>
-<text x="24" y="156" font-size="14">Guyane</text><rect x="300" y="140" width="58.73" height="22" rx="3" fill="#267665"/><text x="368.73" y="156" font-size="14">0,21</text>
-<text x="24" y="190" font-size="14">La Réunion</text><rect x="300" y="174" width="74.53" height="22" rx="3" fill="#267665"/><text x="384.53" y="190" font-size="14">0,27</text>
+<text x="24" y="88" font-size="14">Guadeloupe</text><rect x="300" y="72" width="50.94" height="22" rx="3" fill="#267665"/><text x="360.94" y="88" font-size="14">0,18</text>
+<text x="24" y="122" font-size="14">Martinique</text><rect x="300" y="106" width="43.80" height="22" rx="3" fill="#267665"/><text x="353.80" y="122" font-size="14">0,16</text>
+<text x="24" y="156" font-size="14">Guyane</text><rect x="300" y="140" width="59.20" height="22" rx="3" fill="#267665"/><text x="369.20" y="156" font-size="14">0,21</text>
+<text x="24" y="190" font-size="14">La Réunion</text><rect x="300" y="174" width="73.77" height="22" rx="3" fill="#267665"/><text x="383.77" y="190" font-size="14">0,27</text>
 <text x="24" y="224" font-size="14">Mayotte</text><rect x="300" y="208" width="0.00" height="22" rx="3" fill="#267665"/><text x="310.00" y="224" font-size="14">ND</text>
-<text x="24" y="258" font-size="14">Île-de-France</text><rect x="300" y="242" width="207.54" height="22" rx="3" fill="#267665"/><text x="517.54" y="258" font-size="14">0,75</text>
-<text x="24" y="292" font-size="14">Centre-Val de Loire</text><rect x="300" y="276" width="406.23" height="22" rx="3" fill="#267665"/><text x="716.23" y="292" font-size="14">1,48</text>
-<text x="24" y="326" font-size="14">Bourgogne-Franche-Comté</text><rect x="300" y="310" width="470.70" height="22" rx="3" fill="#267665"/><text x="780.70" y="326" font-size="14">1,71</text>
-<text x="24" y="360" font-size="14">Normandie</text><rect x="300" y="344" width="386.96" height="22" rx="3" fill="#267665"/><text x="696.96" y="360" font-size="14">1,41</text>
-<text x="24" y="394" font-size="14">Hauts-de-France</text><rect x="300" y="378" width="335.98" height="22" rx="3" fill="#267665"/><text x="645.98" y="394" font-size="14">1,22</text>
-<text x="24" y="428" font-size="14">Grand Est</text><rect x="300" y="412" width="463.18" height="22" rx="3" fill="#267665"/><text x="773.18" y="428" font-size="14">1,68</text>
-<text x="24" y="462" font-size="14">Pays de la Loire</text><rect x="300" y="446" width="480.00" height="22" rx="3" fill="#267665"/><text x="790.00" y="462" font-size="14">1,74</text>
-<text x="24" y="496" font-size="14">Bretagne</text><rect x="300" y="480" width="446.06" height="22" rx="3" fill="#267665"/><text x="756.06" y="496" font-size="14">1,62</text>
-<text x="24" y="530" font-size="14">Nouvelle-Aquitaine</text><rect x="300" y="514" width="391.03" height="22" rx="3" fill="#267665"/><text x="701.03" y="530" font-size="14">1,42</text>
-<text x="24" y="564" font-size="14">Occitanie</text><rect x="300" y="548" width="376.86" height="22" rx="3" fill="#267665"/><text x="686.86" y="564" font-size="14">1,37</text>
-<text x="24" y="598" font-size="14">Auvergne-Rhône-Alpes</text><rect x="300" y="582" width="469.81" height="22" rx="3" fill="#267665"/><text x="779.81" y="598" font-size="14">1,71</text>
-<text x="24" y="632" font-size="14">Provence-Alpes-Côte d&#x27;Azur</text><rect x="300" y="616" width="221.91" height="22" rx="3" fill="#267665"/><text x="531.91" y="632" font-size="14">0,81</text>
-<text x="24" y="666" font-size="14">Corse</text><rect x="300" y="650" width="328.13" height="22" rx="3" fill="#267665"/><text x="638.13" y="666" font-size="14">1,19</text>
+<text x="24" y="258" font-size="14">Île-de-France</text><rect x="300" y="242" width="208.50" height="22" rx="3" fill="#267665"/><text x="518.50" y="258" font-size="14">0,75</text>
+<text x="24" y="292" font-size="14">Centre-Val de Loire</text><rect x="300" y="276" width="409.13" height="22" rx="3" fill="#267665"/><text x="719.13" y="292" font-size="14">1,47</text>
+<text x="24" y="326" font-size="14">Bourgogne-Franche-Comté</text><rect x="300" y="310" width="473.65" height="22" rx="3" fill="#267665"/><text x="783.65" y="326" font-size="14">1,71</text>
+<text x="24" y="360" font-size="14">Normandie</text><rect x="300" y="344" width="383.31" height="22" rx="3" fill="#267665"/><text x="693.31" y="360" font-size="14">1,38</text>
+<text x="24" y="394" font-size="14">Hauts-de-France</text><rect x="300" y="378" width="336.93" height="22" rx="3" fill="#267665"/><text x="646.93" y="394" font-size="14">1,21</text>
+<text x="24" y="428" font-size="14">Grand Est</text><rect x="300" y="412" width="465.43" height="22" rx="3" fill="#267665"/><text x="775.43" y="428" font-size="14">1,68</text>
+<text x="24" y="462" font-size="14">Pays de la Loire</text><rect x="300" y="446" width="480.00" height="22" rx="3" fill="#267665"/><text x="790.00" y="462" font-size="14">1,73</text>
+<text x="24" y="496" font-size="14">Bretagne</text><rect x="300" y="480" width="448.99" height="22" rx="3" fill="#267665"/><text x="758.99" y="496" font-size="14">1,62</text>
+<text x="24" y="530" font-size="14">Nouvelle-Aquitaine</text><rect x="300" y="514" width="391.05" height="22" rx="3" fill="#267665"/><text x="701.05" y="530" font-size="14">1,41</text>
+<text x="24" y="564" font-size="14">Occitanie</text><rect x="300" y="548" width="380.06" height="22" rx="3" fill="#267665"/><text x="690.06" y="564" font-size="14">1,37</text>
+<text x="24" y="598" font-size="14">Auvergne-Rhône-Alpes</text><rect x="300" y="582" width="469.97" height="22" rx="3" fill="#267665"/><text x="779.97" y="598" font-size="14">1,69</text>
+<text x="24" y="632" font-size="14">Provence-Alpes-Côte d&#x27;Azur</text><rect x="300" y="616" width="221.83" height="22" rx="3" fill="#267665"/><text x="531.83" y="632" font-size="14">0,80</text>
+<text x="24" y="666" font-size="14">Corse</text><rect x="300" y="650" width="332.84" height="22" rx="3" fill="#267665"/><text x="642.84" y="666" font-size="14">1,20</text>
 <text x="24" y="700" font-size="14">Territoire 975</text><rect x="300" y="684" width="0.00" height="22" rx="3" fill="#267665"/><text x="310.00" y="700" font-size="14">ND</text>
 <text x="24" y="734" font-size="14">Territoire 977</text><rect x="300" y="718" width="0.00" height="22" rx="3" fill="#267665"/><text x="310.00" y="734" font-size="14">ND</text>
 <text x="24" y="768" font-size="14">Territoire 978</text><rect x="300" y="752" width="0.00" height="22" rx="3" fill="#267665"/><text x="310.00" y="768" font-size="14">ND</text>

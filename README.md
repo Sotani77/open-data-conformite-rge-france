@@ -10,24 +10,24 @@
 
 | Région | Communes | Entreprises distinctes | Établissements | Entreprises / 1 000 logements |
 |---|---:|---:|---:|---:|
-| Guadeloupe | 32 | 44 | 44 | 0,184 |
-| Martinique | 34 | 35 | 35 | 0,158 |
-| Guyane | 22 | 22 | 22 | 0,213 |
-| La Réunion | 24 | 108 | 109 | 0,266 |
+| Guadeloupe | 32 | 46 | 46 | 0,192 |
+| Martinique | 34 | 36 | 36 | 0,162 |
+| Guyane | 22 | 23 | 23 | 0,223 |
+| La Réunion | 24 | 110 | 110 | 0,271 |
 | Mayotte | 17 | 3 | 3 | ND |
-| Île-de-France | 1266 | 4614 | 4654 | 0,751 |
-| Centre-Val de Loire | 1754 | 2108 | 2132 | 1,474 |
-| Bourgogne-Franche-Comté | 3685 | 2754 | 2779 | 1,707 |
-| Normandie | 2644 | 2601 | 2643 | 1,381 |
-| Hauts-de-France | 3782 | 3612 | 3660 | 1,214 |
-| Grand Est | 5115 | 4956 | 5005 | 1,677 |
-| Pays de la Loire | 1228 | 3704 | 3750 | 1,730 |
-| Bretagne | 1202 | 3287 | 3337 | 1,618 |
-| Nouvelle-Aquitaine | 4293 | 5215 | 5284 | 1,409 |
-| Occitanie | 4446 | 5202 | 5257 | 1,370 |
-| Auvergne-Rhône-Alpes | 4025 | 7992 | 8058 | 1,694 |
-| Provence-Alpes-Côte d'Azur | 946 | 2598 | 2626 | 0,799 |
-| Corse | 360 | 324 | 325 | 1,199 |
+| Île-de-France | 1266 | 4645 | 4684 | 0,756 |
+| Centre-Val de Loire | 1754 | 2092 | 2115 | 1,463 |
+| Bourgogne-Franche-Comté | 3685 | 2776 | 2802 | 1,721 |
+| Normandie | 2644 | 2653 | 2697 | 1,409 |
+| Hauts-de-France | 3782 | 3632 | 3682 | 1,221 |
+| Grand Est | 5115 | 5005 | 5053 | 1,694 |
+| Pays de la Loire | 1228 | 3769 | 3813 | 1,760 |
+| Bretagne | 1202 | 3293 | 3342 | 1,621 |
+| Nouvelle-Aquitaine | 4293 | 5231 | 5304 | 1,414 |
+| Occitanie | 4446 | 5219 | 5274 | 1,374 |
+| Auvergne-Rhône-Alpes | 4025 | 8096 | 8162 | 1,716 |
+| Provence-Alpes-Côte d'Azur | 946 | 2595 | 2621 | 0,798 |
+| Corse | 360 | 326 | 327 | 1,207 |
 | Territoire 975 | 2 | 0 | 0 | ND |
 | Territoire 977 | 1 | 0 | 0 | ND |
 | Territoire 978 | 1 | 1 | 1 | ND |
@@ -66,7 +66,7 @@ Activer l'environnement avant l'installation, comme décrit dans le guide. La co
 
 ## Objet et intérêt public
 
-Cette édition 2026, observée au 2026-12-15, rapproche la localisation des professionnels de travaux RGE avec la population et le parc de logements des communes françaises. Elle propose un indicateur descriptif de présence locale pour faciliter l'exploration des territoires, les diagnostics préalables et les réutilisations citoyennes. Legibat réalise ce rapprochement en tant que producteur privé. L'ADEME, l'INSEE et les administrations fournissent les sources ; elles ne valident ni les seuils choisis ni les conclusions de cette étude dérivée.
+Cette édition 2026, observée au 2026-12-21, rapproche la localisation des professionnels de travaux RGE avec la population et le parc de logements des communes françaises. Elle propose un indicateur descriptif de présence locale pour faciliter l'exploration des territoires, les diagnostics préalables et les réutilisations citoyennes. Legibat réalise ce rapprochement en tant que producteur privé. L'ADEME, l'INSEE et les administrations fournissent les sources ; elles ne valident ni les seuils choisis ni les conclusions de cette étude dérivée.
 
 La rénovation énergétique mobilise plusieurs métiers. Une présence locale faible peut justifier une analyse complémentaire des entreprises voisines, des transports et de l'organisation des chantiers. Le jeu contribue à informer les ménages et les acteurs territoriaux dans un contexte de prévention des fraudes aux travaux. Il ne permet cependant pas de qualifier une entreprise de frauduleuse, de contrôler sa garantie décennale, de confirmer une attestation Consuel, ni d'estimer un délai d'intervention. La mention RGE ne remplace pas les vérifications documentaires adaptées à chaque chantier.
 
@@ -90,7 +90,7 @@ Ces appellations correspondent à des seuils éditoriaux configurables, sans val
 
 ## Contrôles, résultats et réutilisation
 
-L'exécution contient 34 969 communes, 49 724 établissements et 48 953 entreprises distinctes rattachées, après filtrage. Le rapport précise les lignes rejetées, les correspondances ambiguës et les logements manquants. Les agrégats départementaux et régionaux recomptent les entreprises distinctes à chaque niveau. Ils ne sont pas la simple somme des entreprises communales. Pour chaque ratio agrégé, le numérateur est limité aux communes ayant le dénominateur correspondant, afin de conserver un périmètre comparable.
+L'exécution contient 34 969 communes, 50 095 établissements et 49 308 entreprises distinctes rattachées, après filtrage. Le rapport précise les lignes rejetées, les correspondances ambiguës et les logements manquants. Les agrégats départementaux et régionaux recomptent les entreprises distinctes à chaque niveau. Ils ne sont pas la simple somme des entreprises communales. Pour chaque ratio agrégé, le numérateur est limité aux communes ayant le dénominateur correspondant, afin de conserver un périmètre comparable.
 
 Les CSV UTF-8 sont disponibles avec séparateur point-virgule et virgule ; les nombres utilisent un point décimal. Les codes géographiques doivent être importés comme texte, notamment pour conserver les zéros initiaux et les codes corses. Le Parquet préserve les types et valeurs nulles. Les fichiers JSON apportent les synthèses, la provenance et les contrôles. Le TableSchema décrit les colonnes et les contraintes, et le manifeste donne les empreintes SHA-256 des exports. Les données individuelles, coordonnées de contact et SIRET ne figurent pas dans les exports publics.
 

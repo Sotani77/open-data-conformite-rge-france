@@ -2,9 +2,9 @@
   "mode": "live",
   "partial": false,
   "ademe_url": "https://data.ademe.fr/data-fair/api/v1/datasets/liste-des-entreprises-rge-2",
-  "ademe_data_updated_at": "2026-12-21T04:05:30.050Z",
-  "ademe_total": 154942,
-  "collected_at": "2026-12-21T15:41:38.806315+00:00",
+  "ademe_data_updated_at": "2026-12-28T04:06:19.252Z",
+  "ademe_total": 156340,
+  "collected_at": "2026-12-28T16:54:18.152419+00:00",
   "geo_url": "https://geo.api.gouv.fr/communes",
   "population_millesime": "non fourni par l'API Geo ; date de collecte conservée",
   "ademe_license": {
@@ -12,7 +12,7 @@
     "title": "Licence Ouverte / Open Licence"
   },
   "input_sha256": {
-    "rge.json": "cd2b6a7734c6c18252e8b03345d0c8041437a15e930f8dbf656d52ec7b3cf418",
+    "rge.json": "b13cb28d6f984e0b7f561b72d0bd242f7a016be910cb83ada66e8c71a1dd082a",
     "communes.json": "8db6d465c02d13f72086f91e913823f7d45dfa1f22e93242d03412f50cec86b6",
     "regions.json": "f89eab91c42fae17ddfc5ea779607c7c0ab3f91d99cdd37e4d6561b8de1b456c"
   },
@@ -23,7 +23,7 @@
     "year": 2023,
     "geography_year": 2026
   },
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-28",
   "methodology_version": "1.0.0",
   "housing_mode": "insee",
   "thresholds_per_1000_housing": [
@@ -33,6 +33,6 @@
   "household_size": null,
   "transformation": "communes-sans-etablissement-rge",
   "transformation_version": "1.0.0",
-  "source_manifest_sha256": "d3023e8955d294b38b29adadd069205f319c63a8650c9a294cb3c94b47c66311",
-  "source_parquet_sha256": "7d8e9ef02e7a930e9d83072a93a1ded90b6279d58f6e1a3659cea02fb676ca40"
+  "source_manifest_sha256": "c212861b6a0e58a674a74866e4fff38a0141c4a6ef2712d38fbcca79d2035ae0",
+  "source_parquet_sha256": "d6710cf375d7fe31cba8a2f784e99f65a145f0c0c6d17ccbe3adaad8a39ebbb1"
 }

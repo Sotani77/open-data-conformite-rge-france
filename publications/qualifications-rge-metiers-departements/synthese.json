@@ -6,32 +6,32 @@
     {
       "famille": "pv",
       "famille_travaux": "Photovoltaïque",
-      "nb_qualifications": 5933,
-      "nb_communes_avec_qualification": 3426
+      "nb_qualifications": 5997,
+      "nb_communes_avec_qualification": 3451
     },
     {
       "famille": "pac",
       "famille_travaux": "Pompes à chaleur",
-      "nb_qualifications": 32433,
-      "nb_communes_avec_qualification": 8062
+      "nb_qualifications": 32622,
+      "nb_communes_avec_qualification": 8071
     },
     {
       "famille": "isolation",
       "famille_travaux": "Isolation",
-      "nb_qualifications": 48982,
-      "nb_communes_avec_qualification": 8676
+      "nb_qualifications": 49586,
+      "nb_communes_avec_qualification": 8714
     },
     {
       "famille": "chauffage",
       "famille_travaux": "Chauffage",
-      "nb_qualifications": 38037,
-      "nb_communes_avec_qualification": 9151
+      "nb_qualifications": 38327,
+      "nb_communes_avec_qualification": 9166
     },
     {
       "famille": "menuiserie",
       "famille_travaux": "Menuiserie",
-      "nb_qualifications": 20225,
-      "nb_communes_avec_qualification": 8330
+      "nb_qualifications": 20446,
+      "nb_communes_avec_qualification": 8360
     }
   ]
 }
